@@ -21,6 +21,7 @@
     <string name="example_label">Ejemplo</string>
     <string name="watch_out">Ojo</string>
     <string name="listen">Escuchar</string>
+    <string name="listen_example">Escuchar el ejemplo</string>
     <string name="copy">Copiar</string>
     <string name="show_english">Ver en inglés</string>
     <string name="no_voice">No hay voz instalada para %1$s. Añádela en los ajustes de texto a voz del sistema.</string>

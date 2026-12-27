@@ -47,6 +47,9 @@ data class Entry(
     /** Text to send to text-to-speech: the native script, never the transliteration. */
     val speakable: String get() = word
 
+    /** The example with, in Arabic, how to read it underneath. */
+    val exampleShown: String? get() = listOfNotNull(example, exampleTranslit).joinToString("\n").ifBlank { null }
+
     /** Stable id for learning progress (survives data re-ordering). */
     val cardKey: String get() = "$word|$spanish"
 

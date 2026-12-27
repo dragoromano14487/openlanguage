@@ -154,9 +154,10 @@ class StudyActivity : AppCompatActivity() {
         b.cardHint.isVisible = true
         b.cardAction.setText(R.string.show_meaning)
         b.cardMeaning.text = e.spanish
-        val example = e.example ?: e.exampleTranslit
-        b.cardExample.text = example
-        b.cardExample.isVisible = !example.isNullOrBlank()
+        b.cardExample.text = e.exampleShown
+        b.cardExample.isVisible = e.exampleShown != null
+        b.cardExampleListen.isVisible = e.example != null
+        b.cardExampleListen.setOnClickListener { e.example?.let { speak(it) } }
         b.cardExampleEs.text = e.exampleSpanish
         b.cardExampleEs.isVisible = !e.exampleSpanish.isNullOrBlank()
         b.cardNote.text = e.note
@@ -300,7 +301,7 @@ class StudyActivity : AppCompatActivity() {
         quizDone++
         paintAnswer(q, index)
         val praise = resources.getStringArray(R.array.praise)
-        val example = listOfNotNull(q.entry.example ?: q.entry.exampleTranslit, q.entry.exampleSpanish?.let { "($it)" })
+        val example = listOfNotNull(q.entry.exampleShown, q.entry.exampleSpanish?.let { "($it)" })
             .joinToString(" ")
         b.quizFeedback.text = buildString {
             append(if (correct) praise[rnd.nextInt(praise.size)] else getString(R.string.was_answer, q.options[q.answer]))
@@ -384,8 +385,12 @@ class StudyActivity : AppCompatActivity() {
     }
 
     private fun speak(e: Entry, quiet: Boolean = false) {
+        speak(e.speakable, quiet)
+    }
+
+    private fun speak(text: String, quiet: Boolean = false) {
         val p = pack ?: return
-        speaker?.speak(e.speakable, p.lang.ttsTag) { ok ->
+        speaker?.speak(text, p.lang.ttsTag) { ok ->
             if (!ok && !quiet) toast(getString(R.string.no_voice, p.lang.english))
         }
     }

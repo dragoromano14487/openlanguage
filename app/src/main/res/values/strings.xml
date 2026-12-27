@@ -26,6 +26,7 @@
     <string name="example_label">Example</string>
     <string name="watch_out">Watch out</string>
     <string name="listen">Listen</string>
+    <string name="listen_example">Listen to the example</string>
     <string name="copy">Copy</string>
     <string name="show_english">Show English</string>
     <string name="no_voice">No %1$s voice is installed. Add one in the system text-to-speech settings.</string>

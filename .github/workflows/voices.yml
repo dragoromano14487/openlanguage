@@ -1,0 +1,70 @@
+name: 🔊 Record voices
+
+# Run by hand after changing the course (Actions → 🔊 Record voices → Run workflow).
+# Records the missing clips with Edge's free voices and pushes them to the
+# voices-audio branch. Open a pull request from that branch to main to use them.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: voices
+  cancel-in-progress: false
+
+env:
+  BRANCH: voices-audio
+  CLIPS: app/src/main/assets/voices
+
+jobs:
+  record:
+    name: Record
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write # pushes the voices-audio branch
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - name: 🧰 Install edge-tts and ffmpeg
+        run: |
+          set -eu
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          python3 -m venv "$RUNNER_TEMP/venv"
+          # Not pinned: old versions stop working whenever Microsoft changes the service.
+          "$RUNNER_TEMP/venv/bin/pip" install -q 'edge-tts>=7.4.3'
+
+      - name: ⏬ Keep the clips of an earlier run
+        run: |
+          set -eu
+          if git fetch -q --depth 1 origin "$BRANCH"; then
+            git checkout FETCH_HEAD -- "$CLIPS" || true
+          fi
+
+      - name: 🎙️ Record
+        id: record
+        continue-on-error: true # what was recorded is still saved below
+        run: |
+          "$RUNNER_TEMP/venv/bin/python" tools/build_voices.py
+
+      - name: ⏫ Push the clips
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.ref_name }}
+        run: |
+          set -eu
+          git add -A "$CLIPS"
+          if git diff --cached --quiet; then echo "Nothing new was recorded." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m 'Record voices'
+          git -c credential.helper='!f() { echo username=x-access-token; echo "password=$GH_TOKEN"; }; f' \
+            push -q --force origin "HEAD:refs/heads/$BRANCH"
+          echo "[Open the pull request]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/$BASE...$BRANCH?expand=1)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: ✅ All recorded?
+        run: python3 tools/build_voices.py --check | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash # with pipefail

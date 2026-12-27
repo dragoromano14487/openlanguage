@@ -25,11 +25,22 @@ and vocabulary; free conversation and writing need a person to practise with.
 **Grown-ups' area** (behind a multiplication): dictionary of the guides, grammar lessons,
 vocabulary by theme, 60-second game and translator. Only the translator uses the internet.
 
+### Recording the voices
+
+Actions → **🔊 Record voices** → *Run workflow*. It records only the clips that are missing and puts them on the
+`voices-audio` branch; open a pull request from it to `main`. On a computer: `pip install edge-tts`, install
+ffmpeg, then `python3 tools/build_voices.py`. Until a clip exists, the app uses the phone's own voice.
+
+The recordings come from the free, unofficial service behind Edge's *Read aloud* (through the open-source
+[edge-tts](https://github.com/rany2/edge-tts)), so it can change or refuse requests. Check Microsoft's terms
+before selling the app.
+
 ### Changing the course
 
 The content lives in plain text in `tools/kids/` (one line per word or sentence, `|` between
 languages). After editing: `python3 tools/build_kids_course.py`, which also checks that each function
-word is in the guides. `python3 tools/test_kids.py` plays every lesson in every language.
+word is in the guides. `python3 tools/test_kids.py` plays every lesson in every language
+and checks that the voices cover everything the game says. Then record the voices again.
 
 Translation is **free and needs no API key**: with internet it uses Google Translate's public
 endpoint; without internet, **Google ML Kit** on the phone. Each language pack (~30 MB)
@@ -37,7 +48,8 @@ downloads once (manage them in Settings); after that your text never leaves the 
 
 - minSdk 26 (Android 8.0), targetSdk/compileSdk 36 (Android 16)
 - Kotlin 2.1.21, AGP 8.10.1, Gradle 8.11.1, JDK 17, no Compose, 7 small AndroidX deps
-- Text-to-speech for every language that has a voice installed
+- Every word, example and sentence is recorded with Microsoft Edge's neural voices and bundled, so listening
+  works offline on any phone; other text (the translator) uses the phone's own text-to-speech
 - Select text in any app → **Translate with Palabras**
 
 ## 1. Get the APK (no computer needed)
