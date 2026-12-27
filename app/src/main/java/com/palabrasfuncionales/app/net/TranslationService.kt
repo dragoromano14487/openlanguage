@@ -34,15 +34,15 @@ object TranslationService {
             try {
                 return OnlineTranslator.translate(q, source, target)
             } catch (e: TranslateException) {
-                if (!offlinePossible) throw e // e.g. Yoruba/Zulu with no connection
+                if (!offlinePossible) throw e // no pack for that language
             }
         }
         return withReading(OfflineTranslator.translate(context, q, source, target, allowDownload, onDownloading), q, source, target)
     }
 
     /**
-     * Offline there is no pronunciation from Google, so Arabic, Russian and
-     * Japanese kana get an approximate one from [Romanizer] (marked «aprox.»).
+     * Offline there is no pronunciation from Google, so Arabic and
+     * Russian get an approximate one from [Romanizer] (marked «aprox.»).
      */
     private fun withReading(t: Translation, input: String, source: String?, target: String): Translation {
         var r = t

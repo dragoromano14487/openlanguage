@@ -33,7 +33,7 @@ class LearnTest {
     fun lessonsAreSmallBalancedAndInBookOrder() {
         val list = (0 until 19).map { e(it, "w$it", "m$it", "1. A") } +
             (0 until 3).map { e(19 + it, "g$it", "gm$it", LanguagePack.GLOSSARY) }
-        val lessons = Lessons.build(LanguagePack(Languages.byCode("no")!!, list))
+        val lessons = Lessons.build(LanguagePack(Languages.byCode("ru")!!, list))
         assertEquals(listOf(7, 6, 6, 3), lessons.map { it.entries.size })
         assertEquals(LanguagePack.GLOSSARY, lessons.last().section)
         assertEquals(22, lessons.sumOf { it.entries.size })

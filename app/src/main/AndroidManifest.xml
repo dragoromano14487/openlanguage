@@ -35,15 +35,23 @@
         android:theme="@style/Theme.Palabras"
         tools:targetApi="34">
 
+        <!-- Home: the kids' game. The dictionary and translator sit behind its grown-ups' gate. -->
         <activity
-            android:name=".ui.MainActivity"
+            android:name=".ui.KidsActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
             android:exported="true"
-            android:launchMode="singleTask"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize">
             <!-- "Translate" entry in the text-selection menu of other apps. -->
             <intent-filter android:label="@string/process_text_label">
                 <action android:name="android.intent.action.PROCESS_TEXT" />

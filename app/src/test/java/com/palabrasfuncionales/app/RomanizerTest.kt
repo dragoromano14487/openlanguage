@@ -16,12 +16,5 @@ class RomanizerTest {
     }
 
     @Test
-    fun japaneseKana() {
-        assertEquals("kippu", Romanizer.kana("きっぷ"))
-        assertEquals("koohii", Romanizer.kana("コーヒー"))
-        assertEquals("matchi", Romanizer.kana("マッチ"))
-    }
-
-    @Test
     fun latinLanguagesNeedNothing() = assertNull(Romanizer.romanize("hola", "es"))
 }

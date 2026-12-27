@@ -1,0 +1,36 @@
+#5|El gato y el pez|🐱
+🐱|El gato tiene hambre.|Le chat a faim.|Il gatto ha fame.|O gato está com fome.|Ко́шка хо́чет есть.|الْقِطّ جَائِع.
+🐠|Hay un pez en el agua.|Il y a un poisson dans l'eau.|C'è un pesce nell'acqua.|Há um peixe na água.|В воде́ есть ры́ба.|هُنَاكَ سَمَكَة فِي الْمَاء.
+👋|«¡Hola! ¿Quién eres tú?», dice el pez.|« Bonjour ! Qui es-tu ? », dit le poisson.|«Ciao! Chi sei tu?», dice il pesce.|«Olá! Quem é você?», diz o peixe.|«Приве́т! Кто ты?» — говори́т ры́ба.|«مَرْحَبًا! مَنْ أَنْتَ؟» تَقُول السَّمَكَة.
+😺|«Yo soy el gato. ¿Quieres jugar?»|« Moi, je suis le chat. Tu veux jouer ? »|«Io sono il gatto. Vuoi giocare?»|«Eu sou o gato. Você quer brincar?»|«Я ко́шка. Хо́чешь игра́ть?»|«أَنَا الْقِطّ. هَلْ تُرِيد أَنْ تَلْعَب؟»
+🥛|El gato bebe leche y no come el pez.|Le chat boit du lait et ne mange pas le poisson.|Il gatto beve il latte e non mangia il pesce.|O gato bebe leite e não come o peixe.|Ко́шка пьёт молоко́ и не ест ры́бу.|الْقِطّ يَشْرَب الْحَلِيب وَلَا يَأْكُل السَّمَكَة.
+💕|Ahora son amigos.|Maintenant, ils sont amis.|Adesso sono amici.|Agora eles são amigos.|Тепе́рь они́ друзья́.|الْآن هُمَا صَدِيقَان.
+?¿Qué bebe el gato?|Leche|Agua|Zumo
+?¿Cómo termina el cuento?|Son amigos|El gato come el pez|El pez se va
+#10|La mochila perdida|🎒
+🎒|Leo busca su mochila.|Léo cherche son cartable.|Leo cerca il suo zaino.|Leo procura sua mochila.|Ле́о и́щет свой рюкза́к.|لِيُو يَبْحَث عَنْ حَقِيبَتِهِ.
+🛏️|No está debajo de la cama.|Il n'est pas sous le lit.|Non è sotto il letto.|Não está embaixo da cama.|Его́ нет под крова́тью.|لَيْسَتْ تَحْتَ السَّرِير.
+🍳|No está en la cocina.|Il n'est pas dans la cuisine.|Non è in cucina.|Não está na cozinha.|Его́ нет на ку́хне.|لَيْسَتْ فِي الْمَطْبَخ.
+👩|«Mamá, ¿dónde está mi mochila?»|« Maman, où est mon cartable ? »|«Mamma, dov'è il mio zaino?»|«Mamãe, onde está minha mochila?»|«Ма́ма, где мой рюкза́к?»|«أُمِّي، أَيْنَ حَقِيبَتِي؟»
+🐶|El perro duerme encima de la mochila.|Le chien dort sur le cartable.|Il cane dorme sullo zaino.|O cachorro dorme em cima da mochila.|Соба́ка спит на рюкзаке́.|الْكَلْب يَنَام عَلَى الْحَقِيبَة.
+🏫|Leo va a la escuela muy contento.|Léo va à l'école, très content.|Leo va a scuola molto contento.|Leo vai à escola muito contente.|Ле́о идёт в шко́лу о́чень дово́льный.|يَذْهَب لِيُو إِلَى الْمَدْرَسَة مَسْرُورًا جِدًّا.
+?¿Qué busca Leo?|Su mochila|Su perro|Su cama
+?¿Dónde está la mochila?|Debajo del perro|Debajo de la cama|En la escuela
+#15|Un día en la playa|🏖️
+☀️|Hoy hace calor y vamos a la playa.|Aujourd'hui, il fait chaud et on va à la plage.|Oggi fa caldo e andiamo in spiaggia.|Hoje faz calor e vamos à praia.|Сего́дня жа́рко, и мы е́дем на пляж.|الْيَوْم الْجَوّ حَارّ وَنَذْهَب إِلَى الشَّاطِئ.
+🚌|Viajamos en autobús durante una hora.|On voyage en bus pendant une heure.|Viaggiamo in autobus per un'ora.|Viajamos de ônibus durante uma hora.|Мы е́дем на авто́бусе час.|نُسَافِر بِالْحَافِلَة لِمُدَّة سَاعَة.
+🏊|Primero nado y después como un helado.|D'abord je nage, puis je mange une glace.|Prima nuoto e poi mangio un gelato.|Primeiro nado e depois tomo um sorvete.|Снача́ла я пла́ваю, а пото́м ем моро́женое.|أَسْبَح أَوَّلًا ثُمَّ آكُل الْمُثَلَّجَات.
+🐢|Mi hermana ve una tortuga pequeña.|Ma sœur voit une petite tortue.|Mia sorella vede una piccola tartaruga.|Minha irmã vê uma tartaruga pequena.|Моя́ сестра́ ви́дит ма́ленькую черепа́ху.|أُخْتِي تَرَى سُلَحْفَاة صَغِيرَة.
+🌊|La tortuga quiere volver al mar.|La tortue veut retourner à la mer.|La tartaruga vuole tornare al mare.|A tartaruga quer voltar para o mar.|Черепа́ха хо́чет верну́ться в мо́ре.|السُّلَحْفَاة تُرِيد أَنْ تَعُود إِلَى الْبَحْر.
+👋|Nosotros la ayudamos. ¡Adiós, tortuga!|Nous l'aidons. Au revoir, tortue !|Noi la aiutiamo. Ciao, tartaruga!|Nós a ajudamos. Tchau, tartaruga!|Мы помога́ем ей. Пока́, черепа́ха!|نَحْنُ نُسَاعِدُهَا. مَعَ السَّلَامَة يَا سُلَحْفَاة!
+?¿Cómo van a la playa?|En autobús|En tren|A pie
+?¿Qué quiere la tortuga?|Volver al mar|Comer helado|Dormir
+#20|El dragón que tenía frío|🐉
+🏰|Había una vez un dragón que vivía en un castillo.|Il était une fois un dragon qui vivait dans un château.|C'era una volta un drago che viveva in un castello.|Era uma vez um dragão que morava em um castelo.|Жил-был драко́н, кото́рый жил в за́мке.|كَانَ هُنَاكَ تِنِّين يَعِيش فِي قَلْعَة.
+🥶|Siempre tenía frío porque no tenía fuego.|Il avait toujours froid parce qu'il n'avait pas de feu.|Aveva sempre freddo perché non aveva fuoco.|Ele sempre tinha frio porque não tinha fogo.|Ему́ всегда́ бы́ло хо́лодно, потому́ что у него́ не́ было огня́.|كَانَ دَائِمًا بَرْدَان لِأَنَّهُ لَيْسَ عِنْدَهُ نَار.
+👸|Un día, la reina le dio una manta.|Un jour, la reine lui a donné une couverture.|Un giorno la regina gli diede una coperta.|Um dia, a rainha deu a ele um cobertor.|Одна́жды короле́ва дала́ ему́ одея́ло.|فِي يَوْم مِنَ الْأَيَّام أَعْطَتْهُ الْمَلِكَة بَطَّانِيَّة.
+🤗|«Gracias», dijo el dragón. «Ahora estoy bien.»|« Merci », dit le dragon. « Maintenant, je vais bien. »|«Grazie», disse il drago. «Adesso sto bene.»|«Obrigado», disse o dragão. «Agora estou bem.»|«Спаси́бо, — сказа́л драко́н. — Тепе́рь мне хорошо́».|«شُكْرًا» قَالَ التِّنِّين. «أَنَا بِخَيْر الْآن.»
+🎂|Hicieron una fiesta y comieron pastel.|Ils ont fait une fête et ont mangé du gâteau.|Fecero una festa e mangiarono la torta.|Eles fizeram uma festa e comeram bolo.|Они́ устро́или пра́здник и е́ли торт.|أَقَامُوا حَفْلَة وَأَكَلُوا الْكَعْك.
+💖|Y el dragón nunca más estuvo solo.|Et le dragon n'a plus jamais été seul.|E il drago non fu mai più solo.|E o dragão nunca mais ficou sozinho.|И драко́н никогда́ бо́льше не́ был оди́н.|وَلَمْ يَعُدِ التِّنِّين وَحِيدًا أَبَدًا.
+?¿Por qué tenía frío el dragón?|Porque no tenía fuego|Porque llovía|Porque era de noche
+?¿Qué le dio la reina?|Una manta|Una corona|Un tesoro

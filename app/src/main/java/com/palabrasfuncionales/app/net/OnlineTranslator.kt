@@ -12,8 +12,8 @@ import javax.net.ssl.HttpsURLConnection
 /**
  * Free Google Translate without an API key: the same public endpoint the
  * Google Translate website and browser extensions use. It covers every
- * language here (Yoruba and Zulu too) and returns the pronunciation in Latin
- * letters (Arabic, Japanese, Russian…). It is unofficial, so it can be
+ * language here and returns the pronunciation in Latin
+ * letters (Arabic, Russian). It is unofficial, so it can be
  * rate-limited or change; the app then falls back to on-device ML Kit.
  */
 object OnlineTranslator {

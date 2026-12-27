@@ -78,7 +78,7 @@ class EntrySheet : BottomSheetDialogFragment() {
             try {
                 // The Spanish meaning is more precise than the bare function word.
                 val meaning = TranslationService.translate(ctx, e.spanish, "es", "en", onDownloading = onDownloading)
-                // Offline packs don't cover every language (e.g. Yoruba): then use the Spanish example.
+                // Offline packs don't cover every language: then use the Spanish example.
                 val example = try {
                     e.example?.let { TranslationService.translate(ctx, it, lang.code, "en", onDownloading = onDownloading) }
                 } catch (ex: TranslateException) {

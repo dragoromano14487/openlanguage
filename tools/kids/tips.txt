@@ -1,0 +1,55 @@
+fr|2|Mon, ma, mes: «mi» cambia. Mon père, ma mère, mes amis. Pero ante vocal siempre mon: mon amie.
+fr|3|En francés casi nunca suena la última letra: «chat» suena «sha».
+fr|4|El «no» francés abraza al verbo: ne + verbo + pas. Je ne sais pas.
+fr|5|Con comida se dice du, de la o de l': du pain, de la soupe, de l'eau.
+fr|7|Où con acento es «dónde». Ou sin acento es «o».
+fr|10|À + le = au. Je vais au parc.
+fr|11|Jamais también abraza con ne: je ne mange jamais.
+fr|13|Il y a es «hay» y también «hace»: il y a deux ans = hace dos años.
+fr|15|El sujeto nunca se olvida: siempre «je», «tu», «il»… aunque en español no lo digas.
+fr|17|Personne significa «nadie» cuando va con ne.
+fr|19|Pourtant no es «por tanto»: es «sin embargo».
+it|2|«Mi» lleva artículo: il mio cane. Pero con un familiar solo, no: mia madre.
+it|3|Uno pasa a un delante de casi todo: un gatto, un libro.
+it|4|El plural cambia la última letra: gatto → gatti, casa → case.
+it|5|Senza es «sin» y per es a la vez «por» y «para». ¡Qué fácil!
+it|7|In + il = nel, su + il = sul. Las palabras cortas se abrazan.
+it|10|A las ciudades vas con a (a Roma) y a los países con in (in Italia).
+it|11|Subito es «enseguida», no «súbito».
+it|13|Tra due ore es «dentro de dos horas».
+it|15|Potere, volere y dovere + verbo: posso giocare, voglio mangiare.
+it|17|Se es «si» y si es «se». ¡Están al revés!
+it|19|Perché sirve para «por qué» y para «porque».
+pt|2|Los sonidos con ~ salen por la nariz: mãe, pão, não.
+pt|3|«Lh» suena como «ll» y «nh» como «ñ»: olho, amanhã.
+pt|4|O es «el» y a es «la»: o gato, a vaca.
+pt|5|Muito sirve para «muy» y para «mucho».
+pt|7|Em + o = no, em + a = na: no parque, na cozinha. ¡No es una negación!
+pt|10|A + a = à: vou à praia.
+pt|11|Logo es «enseguida». Até logo! es «¡hasta luego!».
+pt|13|Los días se cuentan: segunda-feira es lunes, terça es martes…
+pt|15|A gente vai significa «nosotros vamos».
+pt|17|Mas es «pero» y mais es «más».
+pt|19|Obrigado lo dice un chico, obrigada lo dice una chica.
+ru|2|El ruso no tiene «el» ni «la». ¡Una cosa menos que aprender!
+ru|3|«Soy» no se dice: Я Ана es «yo, Ana».
+ru|4|La o sin acento suena casi como a: молоко́ suena «malakó».
+ru|5|«Tengo» se dice «en mí hay»: у меня́ есть кот.
+ru|7|Где es «dónde está» y куда́ es «adónde va».
+ru|9|Свой es «mi, tu o su propio»: vale para todos.
+ru|11|Я никогда́ не…: con «nunca» se usa también не, dos noes juntos.
+ru|13|Пока́ es «mientras» y también «¡adiós!».
+ru|15|На́до es «hay que», мо́жно es «se puede» y нельзя́ es «no se puede».
+ru|17|-то es algo concreto: кто́-то es «alguien».
+ru|19|Но es «pero». ¡No es «no»! «No» es нет.
+ar|1|El árabe se lee de derecha a izquierda. ¡Empieza por el otro lado!
+ar|2|Hay dos «tú»: anta para un chico y anti para una chica.
+ar|4|Al- es «el» y «la» a la vez: al-qamar, la luna.
+ar|5|Muchas palabras españolas vienen del árabe: azúcar, arroz, almohada.
+ar|7|«Ser» y «estar» no se dicen: al-bayt kabīr es «la casa es grande».
+ar|9|Los pronombres se pegan al final: kitāb-ī es «mi libro».
+ar|11|Ante letras solares la l no suena: ash-shams, el sol.
+ar|13|Bi- significa «con» o «en» y va pegada: bil-qiṭār, en tren.
+ar|15|Para «tengo» se dice «conmigo hay»: ʿindī.
+ar|17|Hal convierte una frase en pregunta, como el «¿…?».
+ar|19|«Ojalá» viene del árabe: law shāʾa llāh.

@@ -1,0 +1,33 @@
+А а|a de «casa»|🍍|анана́с|piña
+Б б|b de «bota»|🍌|бана́н|plátano
+В в|v con dientes y labio|💧|вода́|agua
+Г г|g de «gato»|🎸|гита́ра|guitarra
+Д д|d|🏠|дом|casa
+Е е|ye de «yeso»|🦝|ено́т|mapache
+Ё ё|yo, siempre fuerte|🦔|ёж|erizo
+Ж ж|«ll» argentina|🦒|жира́ф|jirafa
+З з|s con zumbido de abeja|🦷|зуб|diente
+И и|i|🎲|игра́|juego
+Й й|i breve, como en «hoy»|🥛|йо́гурт|yogur
+К к|k|🐱|ко́шка|gato
+Л л|l|🦁|лев|león
+М м|m|🍯|мёд|miel
+Н н|n|👃|нос|nariz
+О о|o (sin acento, casi a)|🪟|окно́|ventana
+П п|p|🍕|пи́цца|pizza
+Р р|r de «pero»|✋|рука́|mano
+С с|s|🧀|сыр|queso
+Т т|t|🐯|тигр|tigre
+У у|u|🦆|у́тка|pato
+Ф ф|f|📷|фо́то|foto
+Х х|j suave de «jamón»|🍞|хлеб|pan
+Ц ц|ts de «tsunami»|🎪|цирк|circo
+Ч ч|ch de «chico»|🍵|чай|té
+Ш ш|sh, como pidiendo silencio|🎈|ша́рик|globo
+Щ щ|sh larga y suave|🐶|щено́к|cachorrito
+Ъ ъ|signo duro: separa sonidos|🤗|объя́тие|abrazo
+Ы ы|i dura, entre i y u|🧀|сыр|queso
+Ь ь|signo blando: ablanda la letra|🧂|соль|sal
+Э э|e de «eco»|📺|экра́н|pantalla
+Ю ю|yu de «yugo»|👗|ю́бка|falda
+Я я|ya de «yate»|🍎|я́блоко|manzana

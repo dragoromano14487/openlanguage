@@ -1,0 +1,121 @@
+1|Hola, [yo] soy Ana.|Bonjour, [je] suis Ana.|Ciao, [io] sono Ana.|Olá, [eu] sou Ana.|Приве́т, [я] А́на.|مَرْحَبًا، [أَنَا] آنَا.
+1|¿Y [tú]?|Et [toi] ?|E [tu]?|E [você]?|А [ты]?|وَ [أَنْتَ]؟
+1|Estoy [muy] bien.|Je vais [très] bien.|Sto [molto] bene.|Estou [muito] bem.|У меня́ всё [о́чень] хорошо́.|أَنَا بِخَيْر [جِدًّا].
+1|Yo [también].|Moi [aussi].|[Anche] io.|Eu [também].|Я [то́же].|أَنَا [أَيْضًا].
+1|Hola [y] bienvenido.|Bonjour [et] bienvenue.|Ciao [e] benvenuto.|Olá [e] bem-vindo.|Приве́т [и] добро́ пожа́ловать.|مَرْحَبًا وَأَهْلًا.
+1|No entiendo, perdón.|Je ne comprends pas, pardon.|Non capisco, scusa.|Não entendo, desculpa.|Извини́те, я не понима́ю.|عُذْرًا، لَا أَفْهَم.
+2|[Este] es mi papá.|[C'est] mon père.|[Questo] è mio padre.|[Este] é meu pai.|[Э́то] мой па́па.|[هٰذَا] أَبِي.
+2|[Esta] es mi mamá.|[C'est] ma mère.|[Questa] è mia madre.|[Esta] é minha mãe.|[Э́то] моя́ ма́ма.|[هٰذِهِ] أُمِّي.
+2|[Él] es mi hermano.|[Il] est mon frère.|[Lui] è mio fratello.|[Ele] é meu irmão.|[Он] мой брат.|[هُوَ] أَخِي.
+2|[Ella] es mi hermana.|[Elle] est ma sœur.|[Lei] è mia sorella.|[Ela] é minha irmã.|[Она́] моя́ сестра́.|[هِيَ] أُخْتِي.
+2|Vivo [con] mi familia.|J'habite [avec] ma famille.|Vivo [con] la mia famiglia.|Moro [com] minha família.|Я живу́ [с] семьёй.|أَسْكُن [مَعَ] عَائِلَتِي.
+2|Es [mi] amigo.|C'est [mon] ami.|È il [mio] amico.|É o [meu] amigo.|Э́то [мой] друг.|هُوَ صَدِيقِي.
+2|Quiero mucho a mi abuela.|J'aime beaucoup ma grand-mère.|Voglio molto bene a mia nonna.|Amo muito minha avó.|Я о́чень люблю́ ба́бушку.|أُحِبّ جَدَّتِي كَثِيرًا.
+3|¿[Cuántos] años tienes?|Tu as [quel] âge ?|[Quanti] anni hai?|[Quantos] anos você tem?|[Ско́лько] тебе́ лет?|[كَمْ] عُمْرُك؟
+3|Tengo ocho años.|J'ai huit ans.|Ho otto anni.|Tenho oito anos.|Мне во́семь лет.|عُمْرِي ثَمَانِي سَنَوَات.
+3|Tengo [un] gato negro.|J'ai [un] chat noir.|Ho [un] gatto nero.|Tenho [um] gato preto.|У меня́ чёрная ко́шка.|عِنْدِي قِطّ أَسْوَد.
+3|Tengo [una] hermana.|J'ai [une] sœur.|Ho [una] sorella.|Tenho [uma] irmã.|У меня́ есть сестра́.|عِنْدِي أُخْت.
+3|El sol es amarillo.|Le soleil est jaune.|Il sole è giallo.|O sol é amarelo.|Со́лнце жёлтое.|الشَّمْس صَفْرَاء.
+3|Un poco [más], por favor.|Un peu [plus], s'il te plaît.|Un po' di [più], per favore.|Um pouco [mais], por favor.|Чуть [бо́льше], пожа́луйста.|[أَكْثَر] قَلِيلًا مِنْ فَضْلِك.
+4|[El] perro es grande.|[Le] chien est grand.|[Il] cane è grande.|[O] cachorro é grande.|Соба́ка больша́я.|الْكَلْب كَبِير.
+4|[La] vaca bebe agua.|[La] vache boit de l'eau.|[La] mucca beve l'acqua.|[A] vaca bebe água.|Коро́ва пьёт во́ду.|الْبَقَرَة تَشْرَب الْمَاء.
+4|[Hay] un pájaro en el árbol.|[Il y a] un oiseau dans l'arbre.|[C'è] un uccello sull'albero.|[Há] um pássaro na árvore.|На де́реве [есть] пти́ца.|[هُنَاكَ] عُصْفُور عَلَى الشَّجَرَة.
+4|El gato es pequeño, [pero] rápido.|Le chat est petit, [mais] rapide.|Il gatto è piccolo, [ma] veloce.|O gato é pequeno, [mas] rápido.|Ко́шка ма́ленькая, [но] бы́страя.|الْقِطّ صَغِير، [لٰكِنَّهُ] سَرِيع.
+4|El pez [no] habla.|Le poisson ne parle [pas].|Il pesce [non] parla.|O peixe [não] fala.|Ры́ба [не] говори́т.|السَّمَكَة [لَا] تَتَكَلَّم.
+4|Es el perro [de] Ana.|C'est le chien [d']Ana.|È il cane [di] Ana.|É o cachorro [da] Ana.|Э́то соба́ка А́ны.|هٰذَا كَلْب آنَا.
+5|¿Té [o] leche?|Thé [ou] lait ?|Tè [o] latte?|Chá [ou] leite?|Чай [и́ли] молоко́?|شَاي [أَوْ] حَلِيب؟
+5|Té [sin] azúcar, por favor.|Un thé [sans] sucre, s'il te plaît.|Un tè [senza] zucchero, per favore.|Chá [sem] açúcar, por favor.|Чай [без] са́хара, пожа́луйста.|شَاي [بِدُون] سُكَّر، مِنْ فَضْلِك.
+5|La manzana es [para] ti.|La pomme est [pour] toi.|La mela è [per] te.|A maçã é [para] você.|Я́блоко [для] тебя́.|التُّفَّاحَة لَكَ.
+5|Quiero [un poco] de pan.|Je veux [un peu] de pain.|Voglio [un po'] di pane.|Quero [um pouco] de pão.|Я хочу́ [немно́го] хле́ба.|أُرِيد [قَلِيلًا] مِنَ الْخُبْز.
+5|Me gusta el chocolate.|J'aime le chocolat.|Mi piace il cioccolato.|Eu gosto de chocolate.|Мне нра́вится шокола́д.|أُحِبّ الشُّوكُولَاتَة.
+5|¿[Qué] comes?|Tu manges [quoi] ?|[Cosa] mangi?|[O que] você come?|[Что] ты ешь?|[مَاذَا] تَأْكُل؟
+6|Me duele la cabeza.|J'ai mal à la tête.|Ho mal di testa.|Estou com dor de cabeça.|У меня́ боли́т голова́.|عِنْدِي صُدَاع.
+6|Tengo dos ojos y una nariz.|J'ai deux yeux et un nez.|Ho due occhi e un naso.|Tenho dois olhos e um nariz.|У меня́ два гла́за и нос.|عِنْدِي عَيْنَان وَأَنْف.
+6|¿[Cómo] está [tu] hermano?|[Comment] va ton frère ?|[Come] sta tuo fratello?|[Como] está seu irmão?|[Как] твой брат?|[كَيْفَ] حَال أَخِيك؟
+6|El médico está [aquí].|Le médecin est [ici].|Il medico è [qui].|O médico está [aqui].|Врач [здесь].|الطَّبِيب [هُنَا].
+6|Me lavo las manos.|Je me lave les mains.|Mi lavo le mani.|Eu lavo as mãos.|Я мо́ю ру́ки.|أَغْسِل يَدَيَّ.
+6|Hoy estoy enfermo.|Aujourd'hui, je suis malade.|Oggi sono malato.|Hoje estou doente.|Сего́дня я бо́лен.|أَنَا مَرِيض الْيَوْم.
+7|¿[Dónde] está el gato?|[Où] est le chat ?|[Dov'è] il gatto?|[Onde] está o gato?|[Где] ко́шка?|[أَيْنَ] الْقِطّ؟
+7|El gato está [debajo de] la mesa.|Le chat est [sous] la table.|Il gatto è [sotto] il tavolo.|O gato está [embaixo] da mesa.|Ко́шка [под] столо́м.|الْقِطّ [تَحْتَ] الطَّاوِلَة.
+7|El libro está [sobre] la silla.|Le livre est [sur] la chaise.|Il libro è [sulla] sedia.|O livro está [em cima] da cadeira.|Кни́га [на] сту́ле.|الْكِتَاب [عَلَى] الْكُرْسِيّ.
+7|Mamá está [en] la cocina.|Maman est [dans] la cuisine.|La mamma è [in] cucina.|Mamãe está [na] cozinha.|Ма́ма [на] ку́хне.|أُمِّي [فِي] الْمَطْبَخ.
+7|La pelota está [detrás de] la puerta.|Le ballon est [derrière] la porte.|La palla è [dietro] la porta.|A bola está [atrás] da porta.|Мяч [за] две́рью.|الْكُرَة [خَلْفَ] الْبَاب.
+7|Mi cama está [al lado de] la ventana.|Mon lit est [à côté de] la fenêtre.|Il mio letto è [accanto alla] finestra.|Minha cama está [ao lado] da janela.|Моя́ крова́ть [ря́дом] с окно́м.|سَرِيرِي [بِجَانِبِ] النَّافِذَة.
+8|Mi camiseta es azul.|Mon t-shirt est bleu.|La mia maglietta è blu.|Minha camiseta é azul.|Моя́ футбо́лка си́няя.|قَمِيصِي أَزْرَق.
+8|[Nosotros] somos amigos.|[Nous] sommes amis.|[Noi] siamo amici.|[Nós] somos amigos.|[Мы] друзья́.|[نَحْنُ] أَصْدِقَاء.
+8|El abrigo es [demasiado] grande.|Le manteau est [trop] grand.|Il cappotto è [troppo] grande.|O casaco é grande [demais].|Пальто́ [сли́шком] большо́е.|الْمِعْطَف كَبِير جِدًّا.
+8|Quiero [otro] sombrero.|Je veux un [autre] chapeau.|Voglio un [altro] cappello.|Quero [outro] chapéu.|Я хочу́ [другу́ю] шля́пу.|أُرِيد قُبَّعَة [أُخْرَى].
+8|Es [nuestro] perro.|C'est [notre] chien.|È il [nostro] cane.|É o [nosso] cachorro.|Э́то [на́ша] соба́ка.|هٰذَا كَلْبُنَا.
+8|[Todo] está limpio.|[Tout] est propre.|[Tutto] è pulito.|[Tudo] está limpo.|[Всё] чи́сто.|[كُلّ] شَيْء نَظِيف.
+9|¿[Quién] es el profesor?|[Qui] est le professeur ?|[Chi] è l'insegnante?|[Quem] é o professor?|[Кто] учи́тель?|[مَنِ] الْمُعَلِّم؟
+9|[Ellos] leen un libro.|[Ils] lisent un livre.|[Loro] leggono un libro.|[Eles] leem um livro.|[Они́] чита́ют кни́гу.|[هُمْ] يَقْرَؤُونَ كِتَابًا.
+9|Voy a la escuela [cada] día.|Je vais à l'école [chaque] jour.|Vado a scuola [ogni] giorno.|Vou à escola [todo] dia.|Я хожу́ в шко́лу [ка́ждый] день.|أَذْهَب إِلَى الْمَدْرَسَة [كُلّ] يَوْم.
+9|Mi lápiz está en la mochila.|Mon crayon est dans le cartable.|La mia matita è nello zaino.|Meu lápis está na mochila.|Мой каранда́ш в рюкзаке́.|قَلَمِي فِي الْحَقِيبَة.
+9|Tengo una pregunta.|J'ai une question.|Ho una domanda.|Tenho uma pergunta.|У меня́ есть вопро́с.|عِنْدِي سُؤَال.
+9|¿[Qué] color te gusta?|[Quelle] couleur aimes-tu ?|[Quale] colore ti piace?|De [qual] cor você gosta?|[Како́й] цвет тебе́ нра́вится?|[أَيّ] لَوْن تُحِبّ؟
+10|Voy [a] la playa.|Je vais [à] la plage.|Vado [in] spiaggia.|Vou [à] praia.|Я иду́ [на] пляж.|أَذْهَب [إِلَى] الشَّاطِئ.
+10|La escuela está [cerca].|L'école est [près] d'ici.|La scuola è [vicino].|A escola fica [perto].|Шко́ла [бли́зко].|الْمَدْرَسَة [قَرِيبَة].
+10|El museo está [lejos].|Le musée est [loin].|Il museo è [lontano].|O museu fica [longe].|Музе́й [далеко́].|الْمُتْحَف [بَعِيد].
+10|El banco está [entre] el hotel y el parque.|La banque est [entre] l'hôtel et le parc.|La banca è [tra] l'albergo e il parco.|O banco fica [entre] o hotel e o parque.|Банк [ме́жду] гости́ницей и па́рком.|الْبَنْك [بَيْنَ] الْفُنْدُق وَالْحَدِيقَة.
+10|Compro pan en la tienda.|J'achète du pain au magasin.|Compro il pane al negozio.|Compro pão na loja.|Я покупа́ю хлеб в магази́не.|أَشْتَرِي الْخُبْز مِنَ الْمَتْجَر.
+10|¿[Adónde] vas?|[Où] vas-tu ?|[Dove] vai?|[Para onde] você vai?|[Куда́] ты идёшь?|[إِلَى أَيْنَ] تَذْهَب؟
+11|[Ahora] es de noche.|[Maintenant], il fait nuit.|[Adesso] è notte.|[Agora] é noite.|[Сейча́с] ночь.|[الْآن] لَيْل.
+11|¿[Cuándo] es tu cumpleaños?|C'est [quand], ton anniversaire ?|[Quand'è] il tuo compleanno?|[Quando] é seu aniversário?|[Когда́] твой день рожде́ния?|[مَتَى] عِيد مِيلَادِك؟
+11|[Siempre] desayuno a las ocho.|Je déjeune [toujours] à huit heures.|Faccio [sempre] colazione alle otto.|[Sempre] tomo café da manhã às oito.|Я [всегда́] за́втракаю в во́семь.|أَفْطِر [دَائِمًا] فِي الثَّامِنَة.
+11|[Nunca] bebo café.|Je ne bois [jamais] de café.|Non bevo [mai] caffè.|[Nunca] bebo café.|Я [никогда́] не пью ко́фе.|لَا أَشْرَب الْقَهْوَة [أَبَدًا].
+11|Juego [después de] la escuela.|Je joue [après] l'école.|Gioco [dopo] la scuola.|Eu brinco [depois] da escola.|Я игра́ю [по́сле] шко́лы.|أَلْعَب [بَعْدَ] الْمَدْرَسَة.
+11|El sábado vamos al parque.|Samedi, on va au parc.|Sabato andiamo al parco.|No sábado vamos ao parque.|В суббо́ту мы идём в парк.|نَذْهَب إِلَى الْحَدِيقَة يَوْم السَّبْت.
+12|Estoy en casa [porque] llueve.|Je suis à la maison [parce qu']il pleut.|Sono a casa [perché] piove.|Estou em casa [porque] está chovendo.|Я до́ма, [потому́ что] идёт дождь.|أَنَا فِي الْبَيْت [بِسَبَبِ] الْمَطَر.
+12|¿[Por qué] el cielo es azul?|[Pourquoi] le ciel est bleu ?|[Perché] il cielo è blu?|[Por que] o céu é azul?|[Почему́] не́бо си́нее?|[لِمَاذَا] السَّمَاء زَرْقَاء؟
+12|Hace frío, [por eso] llevo abrigo.|Il fait froid, [donc] je mets un manteau.|Fa freddo, [quindi] metto il cappotto.|Está frio, [por isso] uso casaco.|Хо́лодно, [поэ́тому] я в пальто́.|الْجَوّ بَارِد، [لِذٰلِكَ] أَلْبَس الْمِعْطَف.
+12|[Todavía] hay nieve.|Il y a [encore] de la neige.|C'è [ancora] la neve.|[Ainda] há neve.|[Ещё] лежи́т снег.|[مَا زَالَ] هُنَاكَ ثَلْج.
+12|El sol [ya] está en el cielo.|Le soleil est [déjà] dans le ciel.|Il sole è [già] in cielo.|O sol [já] está no céu.|Со́лнце [уже́] на не́бе.|الشَّمْس فِي السَّمَاء.
+12|Veo las estrellas por la noche.|Je vois les étoiles la nuit.|Vedo le stelle di notte.|Vejo as estrelas à noite.|Но́чью я ви́жу звёзды.|أَرَى النُّجُوم فِي اللَّيْل.
+13|Viajo en tren.|Je voyage en train.|Viaggio in treno.|Viajo de trem.|Я е́ду на по́езде.|أُسَافِر بِالْقِطَار.
+13|El camino va [hasta] el mar.|Le chemin va [jusqu'à] la mer.|Il cammino va [fino] al mare.|O caminho vai [até] o mar.|Доро́га идёт [до] мо́ря.|الطَّرِيق يَصِل [إِلَى] الْبَحْر.
+13|[Entonces], ¡vamos!|[Alors], on y va !|[Allora], andiamo!|[Então], vamos!|[Тогда́] пойдём!|[إِذَنْ]، هَيَّا بِنَا!
+13|Leo [durante] el viaje.|Je lis [pendant] le voyage.|Leggo [durante] il viaggio.|Leio [durante] a viagem.|Я чита́ю [во вре́мя] путеше́ствия.|أَقْرَأ [خِلَالَ] الرِّحْلَة.
+13|Mi maleta es roja y grande.|Ma valise est rouge et grande.|La mia valigia è rossa e grande.|Minha mala é vermelha e grande.|Мой чемода́н кра́сный и большо́й.|حَقِيبَتِي حَمْرَاء وَكَبِيرَة.
+13|El avión es más rápido que el barco.|L'avion est plus rapide que le bateau.|L'aereo è più veloce della nave.|O avião é mais rápido que o navio.|Самолёт быстре́е, чем кора́бль.|الطَّائِرَة أَسْرَع مِنَ السَّفِينَة.
+14|El elefante es más grande que el ratón.|L'éléphant est plus grand que la souris.|L'elefante è più grande del topo.|O elefante é maior que o rato.|Слон бо́льше, чем мы́шка.|الْفِيل أَكْبَر مِنَ الْفَأْر.
+14|La botella está [casi] vacía.|La bouteille est [presque] vide.|La bottiglia è [quasi] vuota.|A garrafa está [quase] vazia.|Буты́лка [почти́] пуста́я.|الزُّجَاجَة فَارِغَة [تَقْرِيبًا].
+14|[Solo] tengo un euro.|J'ai [seulement] un euro.|Ho [solo] un euro.|[Só] tenho um euro.|У меня́ [то́лько] оди́н е́вро.|عِنْدِي يُورُو وَاحِد [فَقَطْ].
+14|Es mi [mejor] amiga.|C'est ma [meilleure] amie.|È la mia [migliore] amica.|É minha [melhor] amiga.|Э́то моя́ [лу́чшая] подру́га.|هِيَ [أَفْضَل] صَدِيقَة عِنْدِي.
+14|La casa es vieja, pero bonita.|La maison est vieille, mais belle.|La casa è vecchia, ma bella.|A casa é velha, mas bonita.|Дом ста́рый, но краси́вый.|الْبَيْت قَدِيم وَلٰكِنَّهُ جَمِيل.
+14|El ejercicio es fácil.|L'exercice est facile.|L'esercizio è facile.|O exercício é fácil.|Упражне́ние лёгкое.|التَّمْرِين سَهْل.
+15|[Quiero] aprender a leer.|Je [veux] apprendre à lire.|[Voglio] imparare a leggere.|[Quero] aprender a ler.|Я [хочу́] научи́ться чита́ть.|[أُرِيد] أَنْ أَتَعَلَّم الْقِرَاءَة.
+15|¿[Puedo] beber agua?|Je [peux] boire de l'eau ?|[Posso] bere l'acqua?|[Posso] beber água?|[Мо́жно] попи́ть воды́?|هَلْ [يُمْكِنُ] أَنْ أَشْرَب الْمَاء؟
+15|[Tengo que] dormir.|[Il faut] dormir.|[Devo] dormire.|[Tenho que] dormir.|Мне [на́до] спать.|[يَجِب أَنْ] أَنَام.
+15|Mi mamá trabaja en un hospital.|Ma mère travaille dans un hôpital.|Mia madre lavora in ospedale.|Minha mãe trabalha em um hospital.|Моя́ ма́ма рабо́тает в больни́це.|أُمِّي تَعْمَل فِي مُسْتَشْفَى.
+15|Escucho música y canto.|J'écoute de la musique et je chante.|Ascolto la musica e canto.|Escuto música e canto.|Я слу́шаю му́зыку и пою́.|أَسْتَمِع إِلَى الْمُوسِيقَى وَأُغَنِّي.
+15|Ayer comí pizza.|Hier, j'ai mangé une pizza.|Ieri ho mangiato la pizza.|Ontem comi pizza.|Вчера́ я ел пи́ццу.|أَكَلْتُ الْبِيتْزَا أَمْسِ.
+16|Cocinamos [juntos].|On cuisine [ensemble].|Cuciniamo [insieme].|Cozinhamos [juntos].|Мы гото́вим [вме́сте].|نَطْبُخ [مَعًا].
+16|Canto [mientras] cocino.|Je chante [pendant que] je cuisine.|Canto [mentre] cucino.|Canto [enquanto] cozinho.|Я пою́, [пока́] гото́влю.|أُغَنِّي [بَيْنَمَا] أَطْبُخ.
+16|Ella baila muy [bien].|Elle danse très [bien].|Lei balla molto [bene].|Ela dança muito [bem].|Она́ о́чень [хорошо́] танцу́ет.|هِيَ تَرْقُص [جَيِّدًا].
+16|Vuelvo [enseguida].|Je reviens [tout de suite].|Torno [subito].|Volto [logo].|Я [сра́зу] верну́сь.|سَأَعُود [فَوْرًا].
+16|Abre la puerta, por favor.|Ouvre la porte, s'il te plaît.|Apri la porta, per favore.|Abra a porta, por favor.|Откро́й дверь, пожа́луйста.|اِفْتَح الْبَاب مِنْ فَضْلِك.
+16|Mañana voy a comprar un libro.|Demain, je vais acheter un livre.|Domani compro un libro.|Amanhã vou comprar um livro.|За́втра я куплю́ кни́гу.|سَأَشْتَرِي كِتَابًا غَدًا.
+17|[Si] quieres, jugamos.|[Si] tu veux, on joue.|[Se] vuoi, giochiamo.|[Se] você quiser, a gente brinca.|[Е́сли] хо́чешь, поигра́ем.|[إِذَا] أَرَدْتَ، نَلْعَب.
+17|[Todos] juegan al fútbol.|[Tous] jouent au football.|[Tutti] giocano a calcio.|[Todos] jogam futebol.|[Все] игра́ют в футбо́л.|[الْجَمِيع] يَلْعَبُونَ كُرَة الْقَدَم.
+17|No hay [nadie] en el parque.|Il n'y a [personne] au parc.|Non c'è [nessuno] al parco.|Não há [ninguém] no parque.|В па́рке [никого́] нет.|لَا [أَحَد] فِي الْحَدِيقَة.
+17|No veo [nada].|Je ne vois [rien].|Non vedo [niente].|Não vejo [nada].|Я [ничего́] не ви́жу.|لَا أَرَى [شَيْئًا].
+17|[Alguien] toca la guitarra.|[Quelqu'un] joue de la guitare.|[Qualcuno] suona la chitarra.|[Alguém] toca violão.|[Кто́-то] игра́ет на гита́ре.|هُنَاكَ مَنْ يَعْزِف الْجِيتَار.
+17|Me gusta nadar y dibujar.|J'aime nager et dessiner.|Mi piace nuotare e disegnare.|Gosto de nadar e desenhar.|Я люблю́ пла́вать и рисова́ть.|أُحِبّ السِّبَاحَة وَالرَّسْم.
+18|¿Vienes [conmigo]?|Tu viens [avec moi] ?|Vieni [con me]?|Você vem [comigo]?|Ты идёшь [со мной]?|هَلْ تَأْتِي [مَعِي]؟
+18|¡[Claro] que sí!|[Bien sûr] que oui !|[Certo] che sì!|[Claro] que sim!|[Коне́чно], да!|نَعَم، [طَبْعًا]!
+18|[Quizás] está triste.|Il est [peut-être] triste.|[Forse] è triste.|[Talvez] ele esteja triste.|[Мо́жет быть], ему́ гру́стно.|[رُبَّمَا] هُوَ حَزِين.
+18|No tengo miedo.|Je n'ai pas peur.|Non ho paura.|Não tenho medo.|Я не бою́сь.|أَنَا لَسْتُ خَائِفًا.
+18|Estoy contento porque estás aquí.|Je suis content parce que tu es là.|Sono contento perché sei qui.|Estou contente porque você está aqui.|Я рад, потому́ что ты здесь.|أَنَا سَعِيد لِأَنَّكَ هُنَا.
+18|¿Por qué estás enfadado?|Pourquoi es-tu fâché ?|Perché sei arrabbiato?|Por que você está zangado?|Почему́ ты се́рдишься?|لِمَاذَا أَنْتَ غَاضِب؟
+19|Creo [que] es verdad.|Je pense [que] c'est vrai.|Penso [che] sia vero.|Acho [que] é verdade.|Я ду́маю, [что] э́то пра́вда.|أَعْتَقِد [أَنَّ] هٰذَا صَحِيح.
+19|¿[De dónde] eres?|[D'où] viens-tu ?|[Di dove] sei?|[De onde] você é?|[Отку́да] ты?|[مِنْ أَيْنَ] أَنْتَ؟
+19|¿[A qué hora] empieza la película?|[À quelle heure] commence le film ?|[A che ora] comincia il film?|[A que horas] começa o filme?|[Во ско́лько] начина́ется фильм?|مَتَى يَبْدَأ الْفِيلْم؟
+19|¿Me ayudas, por favor?|Tu m'aides, s'il te plaît ?|Mi aiuti, per favore?|Você me ajuda, por favor?|Помоги́ мне, пожа́луйста.|سَاعِدْنِي مِنْ فَضْلِك.
+19|Me gustaría un helado de fresa.|Je voudrais une glace à la fraise.|Vorrei un gelato alla fragola.|Eu queria um sorvete de morango.|Я хоте́л бы клубни́чное моро́женое.|أُرِيد مُثَلَّجَات بِالْفَرَاوِلَة.
+19|Hablo español y aprendo otro idioma.|Je parle espagnol et j'apprends une autre langue.|Parlo spagnolo e imparo un'altra lingua.|Falo espanhol e aprendo outra língua.|Я говорю́ по-испа́нски и учу́ друго́й язы́к.|أَتَكَلَّم الْإِسْبَانِيَّة وَأَتَعَلَّم لُغَة أُخْرَى.
+20|Había una vez un rey.|Il était une fois un roi.|C'era una volta un re.|Era uma vez um rei.|Жил-был коро́ль.|كَانَ يَا مَا كَانَ مَلِك.
+20|[Primero] como, después juego.|[D'abord] je mange, ensuite je joue.|[Prima] mangio, dopo gioco.|[Primeiro] como, depois brinco.|[Снача́ла] я ем, пото́м игра́ю.|آكُل [أَوَّلًا] ثُمَّ أَلْعَب.
+20|[Por fin] encontró el tesoro.|Il a [enfin] trouvé le trésor.|[Finalmente] ha trovato il tesoro.|[Finalmente] ele achou o tesouro.|[Наконе́ц] он нашёл сокро́вище.|[أَخِيرًا] وَجَدَ الْكَنْز.
+20|Salgo [aunque] llueve.|Je sors [même s']il pleut.|Esco [anche se] piove.|Saio [embora] esteja chovendo.|Я выхожу́, [хотя́] идёт дождь.|أَخْرُج [رَغْمَ] الْمَطَر.
+20|El dragón vive en un castillo.|Le dragon habite dans un château.|Il drago vive in un castello.|O dragão mora em um castelo.|Драко́н живёт в за́мке.|التِّنِّين يَعِيش فِي قَلْعَة.
+20|La reina tiene una corona.|La reine a une couronne.|La regina ha una corona.|A rainha tem uma coroa.|У короле́вы есть коро́на.|عِنْدَ الْمَلِكَة تَاج.

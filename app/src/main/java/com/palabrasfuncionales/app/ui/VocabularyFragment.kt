@@ -20,7 +20,6 @@ import com.palabrasfuncionales.app.databinding.FragmentVocabularyBinding
 import com.palabrasfuncionales.app.databinding.ItemVocabBinding
 import com.palabrasfuncionales.app.learn.Lessons
 import com.palabrasfuncionales.app.learn.SrsStore
-import com.palabrasfuncionales.app.net.TranslateException
 import com.palabrasfuncionales.app.util.Speaker
 import com.palabrasfuncionales.app.util.TextNorm
 import com.palabrasfuncionales.app.util.copyToClipboard
@@ -28,7 +27,6 @@ import com.palabrasfuncionales.app.util.toast
 import com.palabrasfuncionales.app.vocab.VocabItem
 import com.palabrasfuncionales.app.vocab.VocabRepository
 import com.palabrasfuncionales.app.vocab.VocabWord
-import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 
 /** Everyday words by theme (family, food, verbs…), with pronunciation and practice. */
@@ -41,7 +39,6 @@ class VocabularyFragment : Fragment() {
     private var categories: List<String> = emptyList()
     private var category: String? = null
     private var saved: Map<Int, VocabWord> = emptyMap()
-    private var job: Job? = null
     private val adapter = VocabAdapter(
         onClick = { row -> row.word?.let { w -> speak(w.text) } },
         onLongClick = { row ->
@@ -63,7 +60,6 @@ class VocabularyFragment : Fragment() {
         b.language.setOnItemClickListener { _, _, pos, _ -> selectLanguage(langs[pos]) }
         b.query.doAfterTextChanged { refresh() }
         b.practice.setOnClickListener { practice() }
-        b.downloadAll.setOnClickListener { translate(items, all = true) }
 
         viewLifecycleOwner.lifecycleScope.launch {
             items = VocabRepository.items(requireContext())
@@ -81,7 +77,7 @@ class VocabularyFragment : Fragment() {
         prefs().edit().putString(KEY_LANG, l.code).apply()
         b.language.setText(l.label, false)
         viewLifecycleOwner.lifecycleScope.launch {
-            saved = VocabRepository.cached(requireContext(), l.code)
+            saved = VocabRepository.words(requireContext(), l.code)
             if (_b == null) return@launch
             selectCategory(category ?: categories.first())
         }
@@ -91,34 +87,6 @@ class VocabularyFragment : Fragment() {
         category = c
         b.category.setText(c, false)
         refresh()
-        val list = items.filter { it.category == c }
-        if (list.any { it.id !in saved }) translate(list, all = false)
-    }
-
-    private fun translate(list: List<VocabItem>, all: Boolean) {
-        job?.cancel()
-        val ctx = requireContext()
-        val code = lang.code
-        b.progress.isVisible = true
-        b.status.isVisible = true
-        b.status.text = getString(if (all) R.string.vocab_downloading_all else R.string.vocab_translating, lang.english)
-        job = viewLifecycleOwner.lifecycleScope.launch {
-            try {
-                saved = VocabRepository.translate(ctx, code, list) { codes ->
-                    _b?.status?.text = TranslateErrors.downloading(ctx, codes)
-                }
-                if (_b == null || code != lang.code) return@launch
-                b.status.text = if (all) getString(R.string.vocab_all_ready, lang.english) else ""
-                b.status.isVisible = all
-            } catch (e: TranslateException) {
-                if (_b == null) return@launch
-                b.status.text = getString(R.string.vocab_error, TranslateErrors.message(ctx, e))
-                b.status.isVisible = true
-            } finally {
-                _b?.progress?.isVisible = false
-                if (_b != null) refresh()
-            }
-        }
     }
 
     private fun refresh() {
@@ -162,7 +130,6 @@ class VocabularyFragment : Fragment() {
     private fun prefs() = requireContext().getSharedPreferences("ui", Context.MODE_PRIVATE)
 
     override fun onDestroyView() {
-        job?.cancel()
         speaker?.shutdown()
         speaker = null
         b.list.adapter = null

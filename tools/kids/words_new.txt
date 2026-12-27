@@ -1,0 +1,45 @@
+14. Animales|the rabbit|el conejo|🐰|le lapin|il coniglio|o coelho|кро́лик|أَرْنَب
+14. Animales|the bear|el oso|🐻|l'ours|l'orso|o urso|медве́дь|دُبّ
+14. Animales|the tiger|el tigre|🐯|le tigre|la tigre|o tigre|тигр|نَمِر
+14. Animales|the duck|el pato|🦆|le canard|l'anatra|o pato|у́тка|بَطَّة
+14. Animales|the frog|la rana|🐸|la grenouille|la rana|o sapo|лягу́шка|ضِفْدَع
+14. Animales|the butterfly|la mariposa|🦋|le papillon|la farfalla|a borboleta|ба́бочка|فَرَاشَة
+14. Animales|the turtle|la tortuga|🐢|la tortue|la tartaruga|a tartaruga|черепа́ха|سُلَحْفَاة
+14. Animales|the dolphin|el delfín|🐬|le dauphin|il delfino|o golfinho|дельфи́н|دُلْفِين
+14. Animales|the bee|la abeja|🐝|l'abeille|l'ape|a abelha|пчела́|نَحْلَة
+8. Comida y bebida|the ice cream|el helado|🍦|la glace|il gelato|o sorvete|моро́женое|مُثَلَّجَات
+8. Comida y bebida|the chocolate|el chocolate|🍫|le chocolat|il cioccolato|o chocolate|шокола́д|شُوكُولَاتَة
+8. Comida y bebida|the cookie|la galleta|🍪|le biscuit|il biscotto|o biscoito|пече́нье|بَسْكَوِيت
+8. Comida y bebida|the strawberry|la fresa|🍓|la fraise|la fragola|o morango|клубни́ка|فَرَاوِلَة
+8. Comida y bebida|the carrot|la zanahoria|🥕|la carotte|la carota|a cenoura|морко́вь|جَزَرَة
+8. Comida y bebida|the lemon|el limón|🍋|le citron|il limone|o limão|лимо́н|لَيْمُون
+8. Comida y bebida|the pizza|la pizza|🍕|la pizza|la pizza|a pizza|пи́цца|بِيتْزَا
+8. Comida y bebida|the cake|el pastel|🍰|le gâteau|la torta|o bolo|торт|كَعْكَة
+18. Trabajo y estudio|the backpack|la mochila|🎒|le cartable|lo zaino|a mochila|рюкза́к|حَقِيبَة
+18. Trabajo y estudio|the pencil|el lápiz|✏️|le crayon|la matita|o lápis|каранда́ш|قَلَم رَصَاص
+18. Trabajo y estudio|the scissors|las tijeras|✂️|les ciseaux|le forbici|a tesoura|но́жницы|مِقَصّ
+18. Trabajo y estudio|the ruler|la regla|📐|la règle|il righello|a régua|лине́йка|مِسْطَرَة
+18. Trabajo y estudio|the break|el recreo|🤸|la récréation|la ricreazione|o recreio|переме́на|اِسْتِرَاحَة
+12. Transporte y viajes|the motorcycle|la moto|🏍️|la moto|la moto|a moto|мотоци́кл|دَرَّاجَة نَارِيَّة
+12. Transporte y viajes|the rocket|el cohete|🚀|la fusée|il razzo|o foguete|раке́та|صَارُوخ
+12. Transporte y viajes|the truck|el camión|🚚|le camion|il camion|o caminhão|грузови́к|شَاحِنَة
+20. Ocio y deporte|the guitar|la guitarra|🎸|la guitare|la chitarra|o violão|гита́ра|جِيتَار
+20. Ocio y deporte|the doll|la muñeca|🎎|la poupée|la bambola|a boneca|ку́кла|دُمْيَة
+20. Ocio y deporte|the kite|la cometa|🪁|le cerf-volant|l'aquilone|a pipa|возду́шный змей|طَائِرَة وَرَقِيَّة
+20. Ocio y deporte|the balloon|el globo|🎈|le ballon de baudruche|il palloncino|o balão|возду́шный ша́рик|بَالُون
+20. Ocio y deporte|to swim|nadar|🏊|nager|nuotare|nadar|пла́вать|سَبَحَ
+20. Ocio y deporte|to draw|dibujar|🎨|dessiner|disegnare|desenhar|рисова́ть|رَسَمَ
+21. Cuentos|the king|el rey|🤴|le roi|il re|o rei|коро́ль|مَلِك
+21. Cuentos|the queen|la reina|👸|la reine|la regina|a rainha|короле́ва|مَلِكَة
+21. Cuentos|the crown|la corona|👑|la couronne|la corona|a coroa|коро́на|تَاج
+21. Cuentos|the castle|el castillo|🏰|le château|il castello|o castelo|за́мок|قَلْعَة
+21. Cuentos|the dragon|el dragón|🐉|le dragon|il drago|o dragão|драко́н|تِنِّين
+21. Cuentos|the wizard|el mago|🧙‍♂️|le magicien|il mago|o mago|волше́бник|سَاحِر
+21. Cuentos|the fairy|el hada|🧚|la fée|la fata|a fada|фе́я|جِنِّيَّة
+21. Cuentos|the treasure|el tesoro|💎|le trésor|il tesoro|o tesouro|сокро́вище|كَنْز
+21. Cuentos|the robot|el robot|🤖|le robot|il robot|o robô|ро́бот|إِنْسَان آلِيّ
+21. Cuentos|the ghost|el fantasma|👻|le fantôme|il fantasma|o fantasma|привиде́ние|شَبَح
+21. Cuentos|the unicorn|el unicornio|🦄|la licorne|l'unicorno|o unicórnio|единоро́г|وَحِيد الْقَرْن
+21. Cuentos|the wolf|el lobo|🐺|le loup|il lupo|o lobo|волк|ذِئْب
+21. Cuentos|the story|el cuento|📖|l'histoire|la storia|a história|ска́зка|قِصَّة
+21. Cuentos|the friend (girl)|la amiga|👭|l'amie|l'amica|a amiga|подру́га|صَدِيقَة

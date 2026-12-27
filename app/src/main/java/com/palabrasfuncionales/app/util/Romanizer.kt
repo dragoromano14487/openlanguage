@@ -1,18 +1,16 @@
 package com.palabrasfuncionales.app.util
 
 /**
- * Offline reading aid: turns Arabic, Cyrillic and Japanese kana into Latin
- * letters. Arabic is written without short vowels, so its result is only
- * approximate (the online mode gives a fully vowelled reading). Kanji stay as
- * they are offline.
+ * Offline reading aid: turns Arabic and Cyrillic into Latin letters. Arabic is
+ * written without short vowels, so its result is only approximate (the online
+ * mode gives a fully vowelled reading).
  */
 object Romanizer {
-    fun needsRomanization(code: String): Boolean = code in setOf("ar", "ru", "ja")
+    fun needsRomanization(code: String): Boolean = code in setOf("ar", "ru")
 
     fun romanize(text: String, code: String): String? = when (code) {
         "ar" -> arabic(text)
         "ru" -> cyrillic(text)
-        "ja" -> kana(text)
         else -> null
     }?.takeIf { it.isNotBlank() && it != text }
 
@@ -93,54 +91,5 @@ object Romanizer {
         var j = i - 1
         while (j >= 0 && (AR_VOWEL_MARKS.containsKey(w[j]) || w[j] == 'ّ' || w[j] == 'ْ')) j--
         return j >= 0 && AR_CONS.containsKey(w[j])
-    }
-
-    // ---------------- Japanese kana ----------------
-    private val KANA: Map<String, String> by lazy {
-        val base = """
-            あa いi うu えe おo かka きki くku けke こko さsa しshi すsu せse そso たta ちchi つtsu てte とto
-            なna にni ぬnu ねne のno はha ひhi ふfu へhe ほho まma みmi むmu めme もmo やya ゆyu よyo
-            らra りri るru れre ろro わwa をo んn がga ぎgi ぐgu げge ごgo ざza じji ずzu ぜze ぞzo
-            だda ぢji づzu でde どdo ばba びbi ぶbu べbe ぼbo ぱpa ぴpi ぷpu ぺpe ぽpo ゔvu
-            きゃkya きゅkyu きょkyo しゃsha しゅshu しょsho ちゃcha ちゅchu ちょcho にゃnya にゅnyu にょnyo
-            ひゃhya ひゅhyu ひょhyo みゃmya みゅmyu みょmyo りゃrya りゅryu りょryo ぎゃgya ぎゅgyu ぎょgyo
-            じゃja じゅju じょjo びゃbya びゅbyu びょbyo ぴゃpya ぴゅpyu ぴょpyo
-            ぁa ぃi ぅu ぇe ぉo
-        """.trimIndent()
-        val m = HashMap<String, String>()
-        for (tok in base.split(Regex("\\s+")).filter { it.isNotBlank() }) {
-            val kana = tok.takeWhile { it.code > 0x3000 }
-            val roma = tok.substring(kana.length)
-            m[kana] = roma
-            // Katakana is hiragana shifted by 0x60.
-            m[kana.map { (it.code + 0x60).toChar() }.joinToString("")] = roma
-        }
-        m["ティ"] = "ti"; m["ディ"] = "di"; m["ファ"] = "fa"; m["フィ"] = "fi"; m["フェ"] = "fe"; m["フォ"] = "fo"
-        m["ウィ"] = "wi"; m["ウェ"] = "we"; m["シェ"] = "she"; m["ジェ"] = "je"; m["チェ"] = "che"
-        m
-    }
-
-    fun kana(s: String): String {
-        val out = StringBuilder()
-        var i = 0
-        var doubleNext = false
-        while (i < s.length) {
-            val ch = s[i]
-            if (ch == 'っ' || ch == 'ッ') { doubleNext = true; i++; continue }
-            if (ch == 'ー') { out.lastOrNull()?.let { if (it in "aeiou") out.append(it) }; i++; continue }
-            val two = if (i + 1 < s.length) s.substring(i, i + 2) else null
-            val roma = two?.let { KANA[it] }?.also { i += 2 } ?: KANA[ch.toString()]?.also { i += 1 }
-            if (roma == null) {
-                out.append(when (ch) { '。' -> ". "; '、' -> ", "; '？' -> "?"; '！' -> "!"; '　' -> " "; else -> ch.toString() })
-                i++
-                doubleNext = false
-                continue
-            }
-            if (doubleNext && roma.isNotEmpty()) out.append(if (roma.startsWith("ch")) 't' else roma[0])
-            doubleNext = false
-            // は as the topic particle is read "wa" only in context; keep the plain reading.
-            out.append(roma)
-        }
-        return out.toString().trim()
     }
 }

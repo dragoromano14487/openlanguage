@@ -72,7 +72,7 @@
     <string name="sha_label">SHA-1 fingerprint</string>
     <string name="copy_both">Copy both</string>
     <string name="about_title">About</string>
-    <string name="about_body">Function words (articles, prepositions, pronouns, conjunctions, small adverbs) for A1 to B1 learners, with Spanish meanings, examples and the traps Spanish speakers fall into. German, French, Italian, Portuguese, Dutch, Russian, Arabic and Irish.</string>
+    <string name="about_body">Function words (articles, prepositions, pronouns, conjunctions, small adverbs) for A1 to B1 learners, with Spanish meanings, examples and the traps Spanish speakers fall into. French, Italian, Portuguese, Russian and Arabic.</string>
     <string name="version_text">Version %1$s (%2$d)</string>
     <string name="offline_title">Free translation</string>
     <string name="offline_body">Translation runs on your phone with Google ML Kit: free, no account, no API key. Each language pack (about 30 MB) downloads once from Google; after that it works without internet and your text never leaves the phone.</string>
