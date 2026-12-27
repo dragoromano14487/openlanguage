@@ -25,7 +25,7 @@ class SearchTest {
     @Test
     fun exactHeadwordRanksFirst() {
         val pack = LanguagePack(
-            Languages.byCode("de")!!,
+            Languages.byCode("fr")!!,
             listOf(entry(0, "abends", "por la tarde"), entry(1, "aber", "pero"), entry(2, "sondern", "sino; pero"))
         )
         val r = Search.run(pack, "aber", null)

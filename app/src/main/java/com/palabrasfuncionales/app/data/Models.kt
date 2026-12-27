@@ -13,19 +13,11 @@ data class Lang(
 
 object Languages {
     val dictionary: List<Lang> = listOf(
-        Lang("de", "German", "Deutsch", "de-DE"),
         Lang("fr", "French", "Français", "fr-FR"),
         Lang("it", "Italian", "Italiano", "it-IT"),
-        Lang("pt", "Portuguese", "Português", "pt-PT"),
-        Lang("nl", "Dutch", "Nederlands", "nl-NL"),
+        Lang("pt", "Portuguese", "Português", "pt-BR"),
         Lang("ru", "Russian", "Русский", "ru-RU"),
         Lang("ar", "Arabic", "العربية", "ar"),
-        Lang("ga", "Irish", "Gaeilge", "ga-IE"),
-        Lang("no", "Norwegian", "Norsk", "nb-NO"),
-        Lang("yo", "Yoruba", "Yorùbá", "yo-NG"),
-        Lang("sw", "Swahili", "Kiswahili", "sw-KE"),
-        Lang("zu", "Zulu", "isiZulu", "zu-ZA"),
-        Lang("ja", "Japanese", "日本語", "ja-JP"),
     )
     val spanish = Lang("es", "Spanish", "Español", "es-ES")
     val english = Lang("en", "English", "English", "en-US")

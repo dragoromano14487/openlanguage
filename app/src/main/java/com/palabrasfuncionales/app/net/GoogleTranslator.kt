@@ -20,7 +20,7 @@ class TranslateException(message: String, val kind: Kind = Kind.OTHER) : Excepti
 data class Translation(
     val text: String,
     val detectedSource: String?,
-    /** Latin-letter pronunciation of [text] (Arabic, Japanese, Russian…), when known. */
+    /** Latin-letter pronunciation of [text] (Arabic, Russian), when known. */
     val translit: String? = null,
     /** Latin-letter pronunciation of the input text, when known. */
     val sourceTranslit: String? = null,

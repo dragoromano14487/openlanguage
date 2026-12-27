@@ -46,7 +46,7 @@ object OfflineTranslator {
         models.deleteDownloadedModel(TranslateRemoteModel.Builder(lang).build()).await()
     }
 
-    /** Language of [text] as a code ("de", "ru"…), or null if unsure. */
+    /** Language of [text] as a code ("fr", "ru"…), or null if unsure. */
     suspend fun detect(text: String): String? {
         val client = LanguageIdentification.getClient()
         return try {

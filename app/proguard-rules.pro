@@ -8,3 +8,8 @@
 }
 -keepattributes SourceFile,LineNumberTable
 -renamesourcefileattribute SourceFile
+
+# The kids' page calls these by name.
+-keepclassmembers class com.palabrasfuncionales.app.ui.KidsActivity$Bridge {
+    @android.webkit.JavascriptInterface <methods>;
+}

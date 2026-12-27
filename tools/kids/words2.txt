@@ -1,0 +1,202 @@
+la ciudad|🏙️|la ville|la città|a cidade|го́род|مَدِينَة
+el pueblo|🏡|le village|il paese|a vila|дере́вня|قَرْيَة
+la calle|🛣️|la rue|la strada|a rua|у́лица|شَارِع
+la tienda|🏪|le magasin|il negozio|a loja|магази́н|مَتْجَر
+el mercado|🛒|le marché|il mercato|o mercado|ры́нок|سُوق
+el banco|🏦|la banque|la banca|o banco|банк|بَنْك
+la escuela|🏫|l'école|la scuola|a escola|шко́ла|مَدْرَسَة
+la iglesia|⛪|l'église|la chiesa|a igreja|це́рковь|كَنِيسَة
+el parque|🎡|le parc|il parco|o parque|парк|حَدِيقَة
+el restaurante|🍝|le restaurant|il ristorante|o restaurante|рестора́н|مَطْعَم
+el hotel|🏨|l'hôtel|l'albergo|o hotel|гости́ница|فُنْدُق
+la estación|🚉|la gare|la stazione|a estação|вокза́л|مَحَطَّة
+el aeropuerto|🛫|l'aéroport|l'aeroporto|o aeroporto|аэропо́рт|مَطَار
+la playa|🏖️|la plage|la spiaggia|a praia|пляж|شَاطِئ
+el país|🗺️|le pays|il paese|o país|страна́|بَلَد
+el mundo|🌍|le monde|il mondo|o mundo|мир|عَالَم
+la oficina|🏢|le bureau|l'ufficio|o escritório|о́фис|مَكْتَب
+la biblioteca|📚|la bibliothèque|la biblioteca|a biblioteca|библиоте́ка|مَكْتَبَة
+la farmacia|💊|la pharmacie|la farmacia|a farmácia|апте́ка|صَيْدَلِيَّة
+el museo|🏛️|le musée|il museo|o museu|музе́й|مُتْحَف
+el coche|🚗|la voiture|la macchina|o carro|маши́на|سَيَّارَة
+el autobús|🚌|le bus|l'autobus|o ônibus|авто́бус|حَافِلَة
+el tren|🚆|le train|il treno|o trem|по́езд|قِطَار
+el avión|✈️|l'avion|l'aereo|o avião|самолёт|طَائِرَة
+el barco|🚢|le bateau|la nave|o navio|кора́бль|سَفِينَة
+la bicicleta|🚲|le vélo|la bicicletta|a bicicleta|велосипе́д|دَرَّاجَة
+el camino|🛤️|le chemin|il cammino|o caminho|доро́га|طَرِيق
+el billete|🎫|le billet|il biglietto|a passagem|биле́т|تَذْكِرَة
+el viaje|🏝️|le voyage|il viaggio|a viagem|путеше́ствие|رِحْلَة
+la maleta|🧳|la valise|la valigia|a mala|чемода́н|حَقِيبَة سَفَر
+el mapa|🗺️|la carte|la mappa|o mapa|ка́рта|خَرِيطَة
+el sol|☀️|le soleil|il sole|o sol|со́лнце|شَمْس
+la luna|🌙|la lune|la luna|a lua|луна́|قَمَر
+la estrella|⭐|l'étoile|la stella|a estrela|звезда́|نَجْمَة
+el cielo|🌌|le ciel|il cielo|o céu|не́бо|سَمَاء
+la lluvia|🌧️|la pluie|la pioggia|a chuva|дождь|مَطَر
+la nieve|❄️|la neige|la neve|a neve|снег|ثَلْج
+el viento|💨|le vent|il vento|o vento|ве́тер|رِيح
+el mar|🌊|la mer|il mare|o mar|мо́ре|بَحْر
+el río|🏞️|la rivière|il fiume|o rio|река́|نَهْر
+la montaña|⛰️|la montagne|la montagna|a montanha|гора́|جَبَل
+el árbol|🌳|l'arbre|l'albero|a árvore|де́рево|شَجَرَة
+la flor|🌸|la fleur|il fiore|a flor|цвето́к|زَهْرَة
+la tierra|🌱|la terre|la terra|a terra|земля́|أَرْض
+el fuego|🔥|le feu|il fuoco|o fogo|ого́нь|نَار
+el bosque|🌲|la forêt|il bosco|a floresta|лес|غَابَة
+la piedra||la pierre|la pietra|a pedra|ка́мень|حَجَر
+la isla|🏝️|l'île|l'isola|a ilha|о́стров|جَزِيرَة
+hace calor|🥵|il fait chaud|fa caldo|faz calor|жа́рко|الْجَوّ حَارّ
+hace frío|🥶|il fait froid|fa freddo|faz frio|хо́лодно|الْجَوّ بَارِد
+el perro|🐶|le chien|il cane|o cachorro|соба́ка|كَلْب
+el gato|🐱|le chat|il gatto|o gato|ко́шка|قِطّ
+el caballo|🐴|le cheval|il cavallo|o cavalo|ло́шадь|حِصَان
+la vaca|🐮|la vache|la mucca|a vaca|коро́ва|بَقَرَة
+el pájaro|🐦|l'oiseau|l'uccello|o pássaro|пти́ца|عُصْفُور
+el pez|🐠|le poisson|il pesce|o peixe|ры́ба|سَمَكَة
+el león|🦁|le lion|il leone|o leão|лев|أَسَد
+el elefante|🐘|l'éléphant|l'elefante|o elefante|слон|فِيل
+el mono|🐵|le singe|la scimmia|o macaco|обезья́на|قِرْد
+la serpiente|🐍|le serpent|il serpente|a cobra|змея́|ثُعْبَان
+el ratón|🐭|la souris|il topo|o rato|мы́шка|فَأْر
+la gallina|🐔|la poule|la gallina|a galinha|ку́рица|دَجَاجَة
+el cerdo|🐷|le cochon|il maiale|o porco|свинья́|خِنْزِير
+la oveja|🐑|le mouton|la pecora|a ovelha|овца́|خَرُوف
+el insecto|🐞|l'insecte|l'insetto|o inseto|насеко́мое|حَشَرَة
+rojo|#e5383b|rouge|rosso|vermelho|кра́сный|أَحْمَر
+azul|#2667ff|bleu|blu|azul|си́ний|أَزْرَق
+verde|#2ba84a|vert|verde|verde|зелёный|أَخْضَر
+amarillo|#ffd60a|jaune|giallo|amarelo|жёлтый|أَصْفَر
+negro|#111111|noir|nero|preto|чёрный|أَسْوَد
+blanco|#ffffff|blanc|bianco|branco|бе́лый|أَبْيَض
+gris|#9aa0a6|gris|grigio|cinza|се́рый|رَمَادِيّ
+marrón|#7f4f24|marron|marrone|marrom|кори́чневый|بُنِّيّ
+naranja (color)|#ff8500|orange|arancione|laranja|ора́нжевый|بُرْتُقَالِيّ
+rosa (color)|#ff70a6|rose|rosa|rosa|ро́зовый|وَرْدِيّ
+grande|🐘|grand|grande|grande|большо́й|كَبِير
+pequeño|🐜|petit|piccolo|pequeno|ма́ленький|صَغِير
+bueno|😇|bon|buono|bom|хоро́ший|جَيِّد
+malo|😈|mauvais|cattivo|mau|плохо́й|سَيِّئ
+nuevo|✨|nouveau|nuovo|novo|но́вый|جَدِيد
+viejo|🏚️|vieux|vecchio|velho|ста́рый|قَدِيم
+joven|🧑|jeune|giovane|jovem|молодо́й|شَابّ
+bonito|🦋|beau|bello|bonito|краси́вый|جَمِيل
+feo|👹|laid|brutto|feio|некраси́вый|قَبِيح
+fácil|👌|facile|facile|fácil|лёгкий|سَهْل
+difícil|🧩|difficile|difficile|difícil|тру́дный|صَعْب
+caliente|♨️|chaud|caldo|quente|горя́чий|سَاخِن
+frío|🧊|froid|freddo|frio|холо́дный|بَارِد
+alto|🦒|haut|alto|alto|высо́кий|عَالٍ
+bajo||bas|basso|baixo|ни́зкий|مُنْخَفِض
+largo|📏|long|lungo|comprido|дли́нный|طَوِيل
+rápido|🐆|rapide|veloce|rápido|бы́стрый|سَرِيع
+lento|🐢|lent|lento|lento|ме́дленный|بَطِيء
+caro|💎|cher|caro|caro|дорого́й|غَالٍ
+barato|🏷️|pas cher|economico|barato|дешёвый|رَخِيص
+feliz|😄|heureux|felice|feliz|счастли́вый|سَعِيد
+triste|😢|triste|triste|triste|гру́стный|حَزِين
+rico|🤑|riche|ricco|rico|бога́тый|غَنِيّ
+pobre||pauvre|povero|pobre|бе́дный|فَقِير
+fuerte|🏋️|fort|forte|forte|си́льный|قَوِيّ
+débil|🥀|faible|debole|fraco|сла́бый|ضَعِيف
+limpio|🧼|propre|pulito|limpo|чи́стый|نَظِيف
+sucio|🐖|sale|sporco|sujo|гря́зный|وَسِخ
+lleno|🥛|plein|pieno|cheio|по́лный|مَلِيء
+vacío|🫙|vide|vuoto|vazio|пусто́й|فَارِغ
+abierto|🔓|ouvert|aperto|aberto|откры́тый|مَفْتُوح
+cerrado|🔒|fermé|chiuso|fechado|закры́тый|مُغْلَق
+ser||être|essere|ser|быть|كَانَ
+estar||être|stare|estar|быть|كَانَ
+tener|🎁|avoir|avere|ter|име́ть|مَلَكَ
+hacer|🔨|faire|fare|fazer|де́лать|فَعَلَ
+ir|🚶|aller|andare|ir|идти́|ذَهَبَ
+venir|🫴|venir|venire|vir|приходи́ть|جَاءَ
+ver|👀|voir|vedere|ver|ви́деть|رَأَى
+mirar|🔭|regarder|guardare|olhar|смотре́ть|نَظَرَ
+oír|👂|entendre|sentire|ouvir|слы́шать|سَمِعَ
+escuchar|🎧|écouter|ascoltare|escutar|слу́шать|اِسْتَمَعَ
+hablar|🗣️|parler|parlare|falar|говори́ть|تَكَلَّمَ
+decir|💬|dire|dire|dizer|сказа́ть|قَالَ
+comer|🍽️|manger|mangiare|comer|есть|أَكَلَ
+beber|🥤|boire|bere|beber|пить|شَرِبَ
+dormir|😴|dormir|dormire|dormir|спать|نَامَ
+vivir|🏡|vivre|vivere|viver|жить|عَاشَ
+trabajar|👷|travailler|lavorare|trabalhar|рабо́тать|عَمِلَ
+estudiar|📖|étudier|studiare|estudar|занима́ться|دَرَسَ
+aprender|🧠|apprendre|imparare|aprender|учи́ться|تَعَلَّمَ
+leer|📚|lire|leggere|ler|чита́ть|قَرَأَ
+escribir|✍️|écrire|scrivere|escrever|писа́ть|كَتَبَ
+saber|🎓|savoir|sapere|saber|знать|عَرَفَ
+conocer|🤝|connaître|conoscere|conhecer|быть знако́мым|تَعَرَّفَ
+pensar|💭|penser|pensare|pensar|ду́мать|فَكَّرَ
+querer|🌠|vouloir|volere|querer|хоте́ть|أَرَادَ
+poder|🦸|pouvoir|potere|poder|мочь|اِسْتَطَاعَ
+dar|💝|donner|dare|dar|дава́ть|أَعْطَى
+tomar|🤏|prendre|prendere|pegar|брать|أَخَذَ
+comprar|🛍️|acheter|comprare|comprar|покупа́ть|اِشْتَرَى
+pagar|💳|payer|pagare|pagar|плати́ть|دَفَعَ
+abrir|📂|ouvrir|aprire|abrir|открыва́ть|فَتَحَ
+cerrar|🔐|fermer|chiudere|fechar|закрыва́ть|أَغْلَقَ
+esperar|⏳|attendre|aspettare|esperar|ждать|اِنْتَظَرَ
+buscar|🔍|chercher|cercare|procurar|иска́ть|بَحَثَ
+encontrar|💡|trouver|trovare|encontrar|находи́ть|وَجَدَ
+ayudar|🛟|aider|aiutare|ajudar|помога́ть|سَاعَدَ
+jugar|🎮|jouer|giocare|brincar|игра́ть|لَعِبَ
+caminar|🥾|marcher|camminare|andar|ходи́ть|مَشَى
+correr|🏃|courir|correre|correr|бе́гать|رَكَضَ
+sentarse|🪑|s'asseoir|sedersi|sentar-se|сади́ться|جَلَسَ
+entender|👌|comprendre|capire|entender|понима́ть|فَهِمَ
+preguntar|❓|demander|chiedere|perguntar|спра́шивать|سَأَلَ
+responder|🙋|répondre|rispondere|responder|отвеча́ть|أَجَابَ
+llamar|📞|appeler|chiamare|chamar|звать|نَادَى
+amar|😍|aimer|amare|amar|люби́ть|أَحَبَّ
+necesitar||avoir besoin de|avere bisogno di|precisar|нужда́ться|اِحْتَاجَ
+empezar|🏁|commencer|cominciare|começar|начина́ть|بَدَأَ
+terminar|🔚|finir|finire|terminar|зака́нчивать|أَنْهَى
+cocinar|👩‍🍳|cuisiner|cucinare|cozinhar|гото́вить|طَبَخَ
+lavar|🚿|laver|lavare|lavar|мыть|غَسَلَ
+cantar|🎤|chanter|cantare|cantar|петь|غَنَّى
+bailar|💃|danser|ballare|dançar|танцева́ть|رَقَصَ
+el trabajo|💼|le travail|il lavoro|o trabalho|рабо́та|عَمَل
+el dinero|💰|l'argent|i soldi|o dinheiro|де́ньги|مَال
+el libro|📕|le livre|il libro|o livro|кни́га|كِتَاب
+el cuaderno|📓|le cahier|il quaderno|o caderno|тетра́дь|دَفْتَر
+el bolígrafo|🖊️|le stylo|la penna|a caneta|ру́чка|قَلَم
+el papel|📄|le papier|la carta|o papel|бума́га|وَرَق
+la clase|🏫|la classe|la classe|a aula|класс|صَفّ
+el profesor|👨‍🏫|le professeur|l'insegnante|o professor|учи́тель|مُعَلِّم
+el estudiante|👩‍🎓|l'élève|lo studente|o aluno|учени́к|طَالِب
+la pregunta|❓|la question|la domanda|a pergunta|вопро́с|سُؤَال
+la respuesta||la réponse|la risposta|a resposta|отве́т|جَوَاب
+la palabra|🔤|le mot|la parola|a palavra|сло́во|كَلِمَة
+el idioma|🌐|la langue|la lingua|a língua|язы́к|لُغَة
+el ordenador|💻|l'ordinateur|il computer|o computador|компью́тер|حَاسُوب
+el teléfono|📱|le téléphone|il telefono|o telefone|телефо́н|هَاتِف
+la carta|✉️|la lettre|la lettera|a carta|письмо́|رِسَالَة
+el jefe||le chef|il capo|o chefe|нача́льник|مُدِير
+la noticia|📰|la nouvelle|la notizia|a notícia|но́вость|خَبَر
+el amor|💕|l'amour|l'amore|o amor|любо́вь|حُبّ
+la alegría|🤗|la joie|la gioia|a alegria|ра́дость|فَرَح
+el miedo|😱|la peur|la paura|o medo|страх|خَوْف
+la esperanza|🌈|l'espoir|la speranza|a esperança|наде́жда|أَمَل
+la paz|🕊️|la paix|la pace|a paz|мир|سَلَام
+la libertad|🗽|la liberté|la libertà|a liberdade|свобо́да|حُرِّيَّة
+contento|😊|content|contento|contente|дово́льный|مَسْرُور
+enfadado|😠|fâché|arrabbiato|zangado|серди́тый|غَاضِب
+nervioso|😬|nerveux|nervoso|nervoso|не́рвный|مُتَوَتِّر
+aburrido|🥱|ennuyé|annoiato|entediado|ску́чно|ضَجِر
+preocupado|😟|inquiet|preoccupato|preocupado|обеспоко́енный|قَلِق
+tranquilo|😌|calme|tranquillo|tranquilo|споко́йный|هَادِئ
+la verdad|⚖️|la vérité|la verità|a verdade|пра́вда|حَقِيقَة
+el sueño|💤|le rêve|il sogno|o sonho|сон|حُلْم
+la vida|🌻|la vie|la vita|a vida|жизнь|حَيَاة
+el fútbol|⚽|le football|il calcio|o futebol|футбо́л|كُرَة الْقَدَم
+la música|🎵|la musique|la musica|a música|му́зыка|مُوسِيقَى
+la canción|🎶|la chanson|la canzone|a canção|пе́сня|أُغْنِيَة
+el juego|🎲|le jeu|il gioco|o jogo|игра́|لُعْبَة
+la película|🎬|le film|il film|o filme|фильм|فِيلْم
+el deporte|🏅|le sport|lo sport|o esporte|спорт|رِيَاضَة
+la pelota|🏀|le ballon|la palla|a bola|мяч|كُرَة
+la fiesta|🎉|la fête|la festa|a festa|пра́здник|حَفْلَة
+el ajedrez|♟️|les échecs|gli scacchi|o xadrez|ша́хматы|شَطْرَنْج
+la foto|📷|la photo|la foto|a foto|фо́то|صُورَة

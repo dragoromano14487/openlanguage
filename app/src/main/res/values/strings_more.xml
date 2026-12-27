@@ -4,13 +4,8 @@
     <string name="vocab_category">Theme</string>
     <string name="vocab_search_hint">Search in Spanish, English or the language</string>
     <string name="vocab_practice">Practice this theme</string>
-    <string name="vocab_download_all">Download all</string>
-    <string name="vocab_translating">Translating this theme into %s…</string>
-    <string name="vocab_downloading_all">Downloading all the vocabulary in %s for offline use…</string>
-    <string name="vocab_all_ready">All the %s vocabulary is saved on your phone.</string>
-    <string name="vocab_error">Couldn\'t translate: %s</string>
     <string name="vocab_hint">Tap a word to hear it, hold to copy it.</string>
-    <string name="vocab_not_ready">Open the theme with internet once so its words are saved, then practise.</string>
+    <string name="vocab_not_ready">Este tema aún no tiene palabras suficientes para practicar.</string>
     <string name="daily_title">Word and sentence of the day</string>
     <string name="random_title">Random word</string>
     <string name="random_word">Another one</string>
@@ -31,6 +26,6 @@
     <string name="play_again">Play again</string>
     <string name="pronunciation">Pronunciation: %s</string>
     <string name="online_switch">Free online Google Translate (all languages + pronunciation)</string>
-    <string name="online_body">With internet the app uses Google Translate\'s public service: it includes Yoruba and Zulu and shows how Arabic, Japanese or Russian are pronounced in Latin letters. Without internet, or if it fails, it uses the offline packs below.</string>
+    <string name="online_body">With internet the app uses Google Translate\'s public service: it shows how Arabic and Russian are pronounced in Latin letters. Without internet, or if it fails, it uses the offline packs below.</string>
     <string name="pronunciation_approx">Pronunciation (approx., offline): %s</string>
 </resources>

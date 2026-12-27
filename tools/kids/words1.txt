@@ -1,0 +1,197 @@
+hola|👋|bonjour|ciao|olá|приве́т|مَرْحَبًا
+adiós|🚪|au revoir|arrivederci|tchau|пока́|مَعَ السَّلَامَة
+buenos días|🌅|bonjour|buongiorno|bom dia|до́брое у́тро|صَبَاح الْخَيْر
+buenas noches|🌙|bonne nuit|buonanotte|boa noite|споко́йной но́чи|تُصْبِح عَلَى خَيْر
+por favor|🙏|s'il te plaît|per favore|por favor|пожа́луйста|مِنْ فَضْلِك
+gracias|💐|merci|grazie|obrigado|спаси́бо|شُكْرًا
+de nada||de rien|prego|de nada|не́ за что|عَفْوًا
+perdón||pardon|scusa|com licença|извини́те|عُذْرًا
+lo siento|😔|je suis désolé|mi dispiace|desculpa|прости́|آسِف
+sí|✅|oui|sì|sim|да|نَعَم
+no|❌|non|no|não|нет|لَا
+¿cómo estás?||comment ça va ?|come stai?|como você está?|как дела́?|كَيْفَ حَالُك؟
+estoy bien|😊|ça va bien|sto bene|estou bem|у меня́ всё хорошо́|أَنَا بِخَيْر
+me llamo Ana||je m'appelle Ana|mi chiamo Ana|meu nome é Ana|меня́ зову́т А́на|اِسْمِي آنَا
+¿cómo te llamas?||comment tu t'appelles ?|come ti chiami?|como você se chama?|как тебя́ зову́т?|مَا اسْمُك؟
+mucho gusto|🤝|enchanté|piacere|muito prazer|о́чень прия́тно|تَشَرَّفْنَا
+hasta mañana||à demain|a domani|até amanhã|до за́втра|إِلَى الْغَد
+bienvenido|🎉|bienvenue|benvenuto|bem-vindo|добро́ пожа́ловать|أَهْلًا وَسَهْلًا
+no entiendo|🤷|je ne comprends pas|non capisco|não entendo|я не понима́ю|لَا أَفْهَم
+¿hablas español?||tu parles espagnol ?|parli spagnolo?|você fala espanhol?|ты говори́шь по-испа́нски?|هَلْ تَتَكَلَّم الْإِسْبَانِيَّة؟
+hablo un poco||je parle un peu|parlo un po'|falo um pouco|я немно́го говорю́|أَتَكَلَّم قَلِيلًا
+más despacio, por favor|🐌|plus lentement, s'il te plaît|più piano, per favore|mais devagar, por favor|ме́дленнее, пожа́луйста|بِبُطْء مِنْ فَضْلِك
+¿cuánto cuesta?||combien ça coûte ?|quanto costa?|quanto custa?|ско́лько сто́ит?|بِكَمْ هٰذَا؟
+¡ayuda!|🆘|au secours !|aiuto!|socorro!|помоги́те!|النَّجْدَة!
+buena suerte|🍀|bonne chance|buona fortuna|boa sorte|уда́чи|حَظًّا سَعِيدًا
+¿dónde está el baño?|🚻|où sont les toilettes ?|dov'è il bagno?|onde fica o banheiro?|где туале́т?|أَيْنَ الْحَمَّام؟
+¿qué hora es?|🕒|quelle heure est-il ?|che ore sono?|que horas são?|кото́рый час?|كَم السَّاعَة؟
+tengo hambre|🍽️|j'ai faim|ho fame|estou com fome|я хочу́ есть|أَنَا جَائِع
+tengo sed|🥤|j'ai soif|ho sete|estou com sede|я хочу́ пить|أَنَا عَطْشَان
+tengo frío|⛄|j'ai froid|ho freddo|estou com frio|мне хо́лодно|أَنَا بَرْدَان
+estoy cansado|😴|je suis fatigué|sono stanco|estou cansado|я уста́л|أَنَا مُتْعَب
+te quiero|❤️|je t'aime|ti voglio bene|eu te amo|я тебя́ люблю́|أُحِبُّك
+me gusta|👍|j'aime ça|mi piace|eu gosto|мне нра́вится|يُعْجِبُنِي
+no me gusta|👎|je n'aime pas ça|non mi piace|eu não gosto|мне не нра́вится|لَا يُعْجِبُنِي
+¿qué es esto?||qu'est-ce que c'est ?|che cos'è questo?|o que é isto?|что э́то?|مَا هٰذَا؟
+¿puedes ayudarme?||tu peux m'aider ?|puoi aiutarmi?|você pode me ajudar?|ты мо́жешь мне помо́чь?|هَلْ يُمْكِنُك مُسَاعَدَتِي؟
+no sé|🤔|je ne sais pas|non lo so|não sei|я не зна́ю|لَا أَعْرِف
+¡qué bien!|🤩|super !|che bello!|que legal!|здо́рово!|رَائِع!
+¡cuidado!|⚠️|attention !|attenzione!|cuidado!|осторо́жно!|اِنْتَبِه!
+¿de dónde eres?||tu viens d'où ?|di dove sei?|de onde você é?|отку́да ты?|مِنْ أَيْنَ أَنْتَ؟
+soy de México|🇲🇽|je viens du Mexique|sono messicano|sou do México|я из Ме́ксики|أَنَا مِنَ الْمَكْسِيك
+¿qué significa?||qu'est-ce que ça veut dire ?|che cosa significa?|o que significa?|что э́то зна́чит?|مَاذَا يَعْنِي؟
+uno|1️⃣|un|uno|um|оди́н|وَاحِد
+dos|2️⃣|deux|due|dois|два|اِثْنَان
+tres|3️⃣|trois|tre|três|три|ثَلَاثَة
+cuatro|4️⃣|quatre|quattro|quatro|четы́ре|أَرْبَعَة
+cinco|5️⃣|cinq|cinque|cinco|пять|خَمْسَة
+seis|6️⃣|six|sei|seis|шесть|سِتَّة
+siete|7️⃣|sept|sette|sete|семь|سَبْعَة
+ocho|8️⃣|huit|otto|oito|во́семь|ثَمَانِيَة
+nueve|9️⃣|neuf|nove|nove|де́вять|تِسْعَة
+diez|🔟|dix|dieci|dez|де́сять|عَشَرَة
+veinte|2️⃣0️⃣|vingt|venti|vinte|два́дцать|عِشْرُون
+cien|💯|cent|cento|cem|сто|مِئَة
+mil||mille|mille|mil|ты́сяча|أَلْف
+primero|🥇|premier|primo|primeiro|пе́рвый|الْأَوَّل
+segundo|🥈|deuxième|secondo|segundo|второ́й|الثَّانِي
+la mitad|🌓|la moitié|la metà|a metade|полови́на|نِصْف
+el día|🌞|le jour|il giorno|o dia|день|يَوْم
+la noche|🌃|la nuit|la notte|a noite|ночь|لَيْل
+la mañana|🌄|le matin|la mattina|a manhã|у́тро|صَبَاح
+la tarde|🌇|l'après-midi|il pomeriggio|a tarde|ве́чер|مَسَاء
+la semana||la semaine|la settimana|a semana|неде́ля|أُسْبُوع
+el mes||le mois|il mese|o mês|ме́сяц|شَهْر
+el año|🎆|l'année|l'anno|o ano|год|سَنَة
+la hora|⏰|l'heure|l'ora|a hora|час|سَاعَة
+el minuto|⏱️|la minute|il minuto|o minuto|мину́та|دَقِيقَة
+hoy|📅|aujourd'hui|oggi|hoje|сего́дня|الْيَوْم
+ayer|⏪|hier|ieri|ontem|вчера́|أَمْسِ
+mañana|⏩|demain|domani|amanhã|за́втра|غَدًا
+lunes||lundi|lunedì|segunda-feira|понеде́льник|الْاِثْنَيْن
+martes||mardi|martedì|terça-feira|вто́рник|الثُّلَاثَاء
+miércoles||mercredi|mercoledì|quarta-feira|среда́|الْأَرْبِعَاء
+jueves||jeudi|giovedì|quinta-feira|четве́рг|الْخَمِيس
+viernes||vendredi|venerdì|sexta-feira|пя́тница|الْجُمْعَة
+sábado||samedi|sabato|sábado|суббо́та|السَّبْت
+domingo||dimanche|domenica|domingo|воскресе́нье|الْأَحَد
+la primavera|🌷|le printemps|la primavera|a primavera|весна́|رَبِيع
+el verano|🏖️|l'été|l'estate|o verão|ле́то|صَيْف
+el otoño|🍂|l'automne|l'autunno|o outono|о́сень|خَرِيف
+el invierno|☃️|l'hiver|l'inverno|o inverno|зима́|شِتَاء
+el cumpleaños|🎂|l'anniversaire|il compleanno|o aniversário|день рожде́ния|عِيد مِيلَاد
+la madre|👩|la mère|la madre|a mãe|ма́ма|أُمّ
+el padre|👨|le père|il padre|o pai|па́па|أَب
+el hijo||le fils|il figlio|o filho|сын|اِبْن
+la hija||la fille|la figlia|a filha|дочь|اِبْنَة
+el hermano||le frère|il fratello|o irmão|брат|أَخ
+la hermana||la sœur|la sorella|a irmã|сестра́|أُخْت
+el abuelo|👴|le grand-père|il nonno|o avô|де́душка|جَدّ
+la abuela|👵|la grand-mère|la nonna|a avó|ба́бушка|جَدَّة
+el marido||le mari|il marito|o marido|муж|زَوْج
+la esposa||la femme|la moglie|a esposa|жена́|زَوْجَة
+el niño|🧒|l'enfant|il bambino|a criança|ребёнок|طِفْل
+el bebé|👶|le bébé|il neonato|o bebê|малы́ш|رَضِيع
+el amigo|🧑‍🤝‍🧑|l'ami|l'amico|o amigo|друг|صَدِيق
+el hombre|🧔|l'homme|l'uomo|o homem|мужчи́на|رَجُل
+la mujer|👱‍♀️|la dame|la donna|a mulher|же́нщина|اِمْرَأَة
+la gente|👥|les gens|la gente|as pessoas|лю́ди|نَاس
+el vecino|🏘️|le voisin|il vicino|o vizinho|сосе́д|جَار
+la familia|👨‍👩‍👧‍👦|la famille|la famiglia|a família|семья́|عَائِلَة
+el tío||l'oncle|lo zio|o tio|дя́дя|عَمّ
+la tía||la tante|la zia|a tia|тётя|عَمَّة
+el primo||le cousin|il cugino|o primo|двою́родный брат|اِبْن الْعَمّ
+el chico|👦|le garçon|il ragazzo|o menino|ма́льчик|وَلَد
+la chica|👧|la petite fille|la ragazza|a menina|де́вочка|بِنْت
+la cabeza|🗣️|la tête|la testa|a cabeça|голова́|رَأْس
+la cara|🙂|le visage|il viso|o rosto|лицо́|وَجْه
+el ojo|👁️|l'œil|l'occhio|o olho|глаз|عَيْن
+la oreja|👂|l'oreille|l'orecchio|a orelha|у́хо|أُذُن
+la nariz|👃|le nez|il naso|o nariz|нос|أَنْف
+la boca|👄|la bouche|la bocca|a boca|рот|فَم
+el diente|🦷|la dent|il dente|o dente|зуб|سِنّ
+la mano|✋|la main|la mano|a mão|рука́|يَد
+el brazo|💪|le bras|il braccio|o braço|рука́|ذِرَاع
+la pierna|🦵|la jambe|la gamba|a perna|нога́|سَاق
+el pie|🦶|le pied|il piede|o pé|ступня́|قَدَم
+el corazón|💖|le cœur|il cuore|o coração|се́рдце|قَلْب
+el estómago||le ventre|la pancia|a barriga|живо́т|بَطْن
+la espalda||le dos|la schiena|as costas|спина́|ظَهْر
+el pelo|💇|les cheveux|i capelli|o cabelo|во́лосы|شَعْر
+el dedo|☝️|le doigt|il dito|o dedo|па́лец|إِصْبَع
+la piel||la peau|la pelle|a pele|ко́жа|جِلْد
+la sangre|🩸|le sang|il sangue|o sangue|кровь|دَم
+el cuello||le cou|il collo|o pescoço|ше́я|رَقَبَة
+la rodilla||le genou|il ginocchio|o joelho|коле́но|رُكْبَة
+el médico|👨‍⚕️|le médecin|il medico|o médico|врач|طَبِيب
+el hospital|🏥|l'hôpital|l'ospedale|o hospital|больни́ца|مُسْتَشْفَى
+la medicina|💊|le médicament|la medicina|o remédio|лека́рство|دَوَاء
+el dolor|🤕|la douleur|il dolore|a dor|боль|أَلَم
+la fiebre|🤒|la fièvre|la febbre|a febre|температу́ра|حُمَّى
+enfermo|🤢|malade|malato|doente|больно́й|مَرِيض
+sano|🏃|en bonne santé|sano|saudável|здоро́вый|سَلِيم
+cansado|😪|fatigué|stanco|cansado|уста́лый|مُتْعَب
+el dentista||le dentiste|il dentista|o dentista|стомато́лог|طَبِيب أَسْنَان
+la enfermera|👩‍⚕️|l'infirmière|l'infermiera|a enfermeira|медсестра́|مُمَرِّضَة
+el pan|🍞|le pain|il pane|o pão|хлеб|خُبْز
+el agua|💧|l'eau|l'acqua|a água|вода́|مَاء
+la leche|🥛|le lait|il latte|o leite|молоко́|حَلِيب
+el café|☕|le café|il caffè|o café|ко́фе|قَهْوَة
+el té|🍵|le thé|il tè|o chá|чай|شَاي
+el arroz|🍚|le riz|il riso|o arroz|рис|أَرُزّ
+la carne|🥩|la viande|la carne|a carne|мя́со|لَحْم
+el pollo|🍗|le poulet|il pollo|o frango|ку́рица|دَجَاج
+el pescado|🐟|le poisson|il pesce|o peixe|ры́ба|سَمَك
+el huevo|🥚|l'œuf|l'uovo|o ovo|яйцо́|بَيْضَة
+la fruta|🍇|les fruits|la frutta|a fruta|фру́кты|فَاكِهَة
+la manzana|🍎|la pomme|la mela|a maçã|я́блоко|تُفَّاحَة
+el plátano|🍌|la banane|la banana|a banana|бана́н|مَوْزَة
+la naranja|🍊|l'orange|l'arancia|a laranja|апельси́н|بُرْتُقَالَة
+las verduras|🥦|les légumes|le verdure|os legumes|о́вощи|خُضَار
+la patata|🥔|la pomme de terre|la patata|a batata|карто́шка|بَطَاطَا
+el tomate|🍅|la tomate|il pomodoro|o tomate|помидо́р|طَمَاطِم
+la cebolla|🧅|l'oignon|la cipolla|a cebola|лук|بَصَل
+el queso|🧀|le fromage|il formaggio|o queijo|сыр|جُبْن
+el azúcar|🍬|le sucre|lo zucchero|o açúcar|са́хар|سُكَّر
+la sal|🧂|le sel|il sale|o sal|соль|مِلْح
+la sopa|🍲|la soupe|la zuppa|a sopa|суп|حَسَاء
+el desayuno|🥐|le petit-déjeuner|la colazione|o café da manhã|за́втрак|فَطُور
+el almuerzo|🍛|le déjeuner|il pranzo|o almoço|обе́д|غَدَاء
+la cena|🌮|le dîner|la cena|o jantar|у́жин|عَشَاء
+el zumo|🧃|le jus|il succo|o suco|сок|عَصِير
+los frijoles||les haricots|i fagioli|o feijão|фасо́ль|فَاصُولِيَا
+el maíz|🌽|le maïs|il mais|o milho|кукуру́за|ذُرَة
+la casa|🏠|la maison|la casa|a casa|дом|بَيْت
+la habitación||la chambre|la camera|o quarto|ко́мната|غُرْفَة
+la cocina|🍳|la cuisine|la cucina|a cozinha|ку́хня|مَطْبَخ
+el baño|🛁|la salle de bain|il bagno|o banheiro|ва́нная|حَمَّام
+la cama|🛏️|le lit|il letto|a cama|крова́ть|سَرِير
+la mesa||la table|il tavolo|a mesa|стол|طَاوِلَة
+la silla|🪑|la chaise|la sedia|a cadeira|стул|كُرْسِيّ
+la puerta|🚪|la porte|la porta|a porta|дверь|بَاب
+la ventana|🪟|la fenêtre|la finestra|a janela|окно́|نَافِذَة
+la llave|🔑|la clé|la chiave|a chave|ключ|مِفْتَاح
+la pared|🧱|le mur|il muro|a parede|стена́|جِدَار
+el suelo||le sol|il pavimento|o chão|пол|أَرْضِيَّة
+la luz|💡|la lumière|la luce|a luz|свет|ضَوْء
+la cuchara|🥄|la cuillère|il cucchiaio|a colher|ло́жка|مِلْعَقَة
+el cuchillo|🔪|le couteau|il coltello|a faca|нож|سِكِّين
+el tenedor|🍴|la fourchette|la forchetta|o garfo|ви́лка|شَوْكَة
+el plato|🍽️|l'assiette|il piatto|o prato|таре́лка|صَحْن
+el vaso|🥛|le verre|il bicchiere|o copo|стака́н|كُوب
+la taza|☕|la tasse|la tazza|a xícara|ча́шка|فِنْجَان
+el jabón|🧼|le savon|il sapone|o sabonete|мы́ло|صَابُون
+la toalla||la serviette|l'asciugamano|a toalha|полоте́нце|مِنْشَفَة
+la almohada||l'oreiller|il cuscino|o travesseiro|поду́шка|وِسَادَة
+la manta||la couverture|la coperta|o cobertor|одея́ло|بَطَّانِيَّة
+la ropa|🧺|les vêtements|i vestiti|a roupa|оде́жда|مَلَابِس
+la camisa|👔|la chemise|la camicia|a camisa|руба́шка|قَمِيص
+los pantalones|👖|le pantalon|i pantaloni|a calça|брю́ки|بَنْطَلُون
+el zapato|👞|la chaussure|la scarpa|o sapato|боти́нок|حِذَاء
+el abrigo|🧥|le manteau|il cappotto|o casaco|пальто́|مِعْطَف
+el sombrero|👒|le chapeau|il cappello|o chapéu|шля́па|قُبَّعَة
+el vestido|👗|la robe|il vestito|o vestido|пла́тье|فُسْتَان
+la falda||la jupe|la gonna|a saia|ю́бка|تَنُّورَة
+el calcetín|🧦|la chaussette|il calzino|a meia|носо́к|جَوْرَب
+la chaqueta||la veste|la giacca|a jaqueta|ку́ртка|سُتْرَة
+la camiseta|👕|le t-shirt|la maglietta|a camiseta|футбо́лка|قَمِيص رِيَاضِيّ

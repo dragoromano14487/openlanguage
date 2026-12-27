@@ -1,26 +1,39 @@
-# Palabras: learn function words + dictionary + translator (Android 8 → 16)
+# Palabras: languages for kids, from A1 into A2 (Android 8 → 16)
 
-**Learn mode**: each chapter of the guides split into 8-word lessons. Flashcards
-(listen, say it aloud, flip), then a quiz in both directions where mistakes come
-back at the end, then spaced repetition (Leitner: 1, 2, 4, 8, 16 days) with a
-daily review, streak, tip of the day and a 10-minute daily method.
+A colourful learning game for Spanish-speaking children (and curious adults) with
+**French, Italian, Portuguese (Brazil), Russian and Arabic**. Everything in the game
+works offline: no ads, no accounts, no tracking.
 
-**Word and sentence of the day** (with "another one" for random words), a
-**60-second game** with records, and a **Vocabulary** tab: ~400 everyday words
-in 20 themes (family, food, body, verbs…) translated into each language with
-pronunciation, saved on the phone after the first time, with practice lessons.
+**Kami**, a chameleon who changes colour with each language, leads the way:
 
-Offline dictionary of the A1–B1 function words from the thirteen guides
-(German, French, Italian, Portuguese, Dutch, Russian, Arabic, Irish, Norwegian,
-Yoruba, Swahili, Zulu, Japanese → Spanish): **3,834 entries** with Spanish meaning, examples, "watch out" notes and chapter
-filter. Each entry can show its **English** meaning, and the **Translator** tab
-is a mini Google Translate (type or speak, translation appears as you type,
-listen, copy) between English, Spanish and the 8 languages.
+- **A path of 20 units** (10 at A1, 10 at A2) and more than 100 short lessons per language,
+  plus an alphabet unit for Russian and Arabic
+- **444 everyday words** in 21 themes, **about 100 function words** per language taken from the
+  five guides, **121 sentences** and **4 short stories** with questions
+- Ten kinds of exercise: pictures, listening, meanings, pairs, spelling, fill the gap,
+  build the sentence, letters, stories
+- **Arabic and Russian always show how to say them**, written the Spanish way
+  (كِتَاب → `ki-táab`), with a key to the symbols in Settings
+- Mistakes come back at the end of the lesson, then spaced repetition (1, 2, 4, 8, 16 days),
+  stars, streak, and an album of learned words
+- No lives and no lock-outs: a child can always keep trying
+- A challenge at the end of each unit, which also lets you skip ahead
 
-Translation is **free and needs no API key**: with internet it uses Google Translate's public endpoint (all 15 languages, including Yoruba and Zulu, plus Latin-letter pronunciation of Arabic, Japanese, Russian); without internet: it uses **Google ML Kit**
-on-device translation. Each language pack (~30 MB) downloads once from Google
-(manage them in Settings); after that it works offline and your text never
-leaves the phone. A Google Cloud API key is optional.
+The course covers A1 vocabulary and grammar words and starts A2. It trains reading, listening
+and vocabulary; free conversation and writing need a person to practise with.
+
+**Grown-ups' area** (behind a multiplication): dictionary of the guides, grammar lessons,
+vocabulary by theme, 60-second game and translator. Only the translator uses the internet.
+
+### Changing the course
+
+The content lives in plain text in `tools/kids/` (one line per word or sentence, `|` between
+languages). After editing: `python3 tools/build_kids_course.py`, which also checks that each function
+word is in the guides. `python3 tools/test_kids.py` plays every lesson in every language.
+
+Translation is **free and needs no API key**: with internet it uses Google Translate's public
+endpoint; without internet, **Google ML Kit** on the phone. Each language pack (~30 MB)
+downloads once (manage them in Settings); after that your text never leaves the phone.
 
 - minSdk 26 (Android 8.0), targetSdk/compileSdk 36 (Android 16)
 - Kotlin 2.1.21, AGP 8.10.1, Gradle 8.11.1, JDK 17, no Compose, 7 small AndroidX deps

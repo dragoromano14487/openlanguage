@@ -1,0 +1,115 @@
+1|yo|je|io|eu|я|أَنَا
+1|tú|tu|tu|você|ты|أَنْتَ
+1|y|et|e|e|и|وَ
+1|muy|très|molto|muito|о́чень|جِدًّا
+1|también|aussi|anche|também|то́же|أَيْضًا
+2|él|il|lui|ele|он|هُوَ
+2|ella|elle|lei|ela|она́|هِيَ
+2|mi (masculino)|mon|mio|meu|мой|-
+2|mi (femenino)|ma|mia|minha|моя́|-
+2|este|ce|questo|este|э́тот|هٰذَا
+2|esta|cette|questa|esta|э́та|هٰذِهِ
+2|con|avec|con|com|с|مَعَ
+3|un|un|un|um|-|-
+3|una|une|una|uma|-|-
+3|cuánto|combien|quanto|quanto|ско́лько|كَمْ
+3|más|plus|più|mais|бо́льше|أَكْثَر
+3|menos|moins|meno|menos|ме́ньше|أَقَلّ
+4|el|le|il|o|-|-
+4|la|la|la|a|-|-
+4|los|les|i|os|-|-
+4|hay|il y a|c'è|há|есть|هُنَاكَ
+4|pero|mais|ma|mas|но|لٰكِنْ
+4|de|de|di|de|-|مِنْ
+4|no (delante del verbo)|-|non|-|не|-
+5|o|ou|o|ou|и́ли|أَوْ
+5|sin|sans|senza|sem|без|بِدُونِ
+5|para|pour|per|para|для|لِـ
+5|mucho|beaucoup|-|-|мно́го|كَثِير
+5|un poco|un peu|un po'|um pouco|немно́го|قَلِيل
+5|qué|quoi|cosa|o que|что|مَاذَا
+6|tu (masculino)|ton|tuo|seu|твой|-
+6|su (de él)|son|suo|dele|его́|-
+6|aquí|ici|qui|aqui|здесь|هُنَا
+6|cómo|comment|come|como|как|كَيْفَ
+6|tengo|-|-|-|у меня́ есть|عِنْدِي
+7|en|dans|in|em|в|فِي
+7|encima de|sur|su|em cima de|на|عَلَى
+7|debajo de|sous|sotto|embaixo de|под|تَحْتَ
+7|delante de|devant|davanti a|em frente a|пе́ред|أَمَامَ
+7|detrás de|derrière|dietro|atrás de|за|خَلْفَ
+7|al lado de|à côté de|accanto a|ao lado de|ря́дом с|بِجَانِبِ
+7|dónde|où|dove|onde|где|أَيْنَ
+8|nosotros|nous|noi|nós|мы|نَحْنُ
+8|nuestro|notre|nostro|nosso|наш|-
+8|ese, aquel|-|quello|aquele|тот|ذٰلِكَ
+8|demasiado|trop|troppo|demais|сли́шком|-
+8|todo|tout|tutto|tudo|всё|كُلّ
+8|otro|autre|altro|outro|друго́й|آخَر
+9|ustedes, vosotros|vous|voi|vocês|вы|أَنْتُمْ
+9|ellos|ils|loro|eles|они́|هُمْ
+9|quién|qui|chi|quem|кто|مَنْ
+9|cuál, qué|quel|quale|qual|како́й|أَيّ
+9|cada|chaque|ogni|cada|ка́ждый|-
+9|algo|quelque chose|qualcosa|alguma coisa|что́-то|شَيْء
+10|a (hacia un lugar)|à|a|-|-|إِلَى
+10|desde, de (un lugar)|-|da|desde|из|-
+10|cerca|près|vicino|perto|бли́зко|قَرِيب
+10|lejos|loin|lontano|longe|далеко́|بَعِيد
+10|entre|entre|tra|entre|ме́жду|بَيْنَ
+10|allí|là-bas|lì|ali|там|-
+10|adónde|-|-|para onde|куда́|إِلَى أَيْنَ
+11|ahora|maintenant|adesso|agora|сейча́с|الْآن
+11|antes|avant|prima|antes|ра́ньше|قَبْلَ
+11|después|après|dopo|depois|пото́м|بَعْدَ
+11|cuándo|quand|quando|quando|когда́|مَتَى
+11|siempre|toujours|sempre|sempre|всегда́|دَائِمًا
+11|nunca|jamais|mai|nunca|никогда́|أَبَدًا
+11|a veces|parfois|a volte|às vezes|иногда́|أَحْيَانًا
+12|porque|parce que|-|porque|потому́ что|لِأَنَّ
+12|por qué|pourquoi|perché~por qué; porque|por que|почему́|لِمَاذَا
+12|cuando (al unir frases)|-|-|-|-|عِنْدَمَا
+12|así que, por eso|donc|quindi|por isso|поэ́тому|لِذٰلِكَ
+12|ya|déjà|già|já|уже́|قَدْ
+12|todavía|encore|ancora|ainda|ещё|مَا زَالَ
+13|hasta|jusqu'à|fino a|até|до|حَتَّى
+13|desde (un momento)|depuis|-|-|-|مُنْذُ
+13|hacia|vers|verso|-|к|نَحْوَ
+13|entonces|alors|allora|então|тогда́|إِذَنْ
+13|durante|pendant|durante|durante|во вре́мя|خِلَالَ
+14|casi|presque|quasi|quase|почти́|تَقْرِيبًا
+14|bastante|assez|abbastanza|bastante|доста́точно|-
+14|mejor|meilleur|migliore|melhor|лу́чше|أَفْضَل
+14|peor|pire|peggiore|pior|ху́же|-
+14|solo (nada más)|seulement|solo|só|то́лько|فَقَطْ
+14|como, igual que|comme|-|-|-|مِثْل
+15|puedo|peux|posso|posso|могу́|أَسْتَطِيعُ
+15|quiero|veux|voglio|quero|хочу́|أُرِيدُ
+15|hay que, tengo que|il faut|devo|tenho que|на́до|يَجِبُ أَنْ
+15|se puede|-|-|-|мо́жно|يُمْكِنُ
+15|no se puede|-|-|-|нельзя́|-
+16|mientras|pendant que|mentre|enquanto|пока́|بَيْنَمَا
+16|bien|bien|bene|bem|хорошо́|جَيِّدًا
+16|mal|mal|male|mal|пло́хо|-
+16|juntos|ensemble|insieme|juntos|вме́сте|مَعًا
+16|enseguida|tout de suite|subito|logo|сра́зу|فَوْرًا
+17|si (condición)|si|se|se|е́сли|إِذَا
+17|nadie|personne|nessuno|ninguém|никто́|لَا أَحَد
+17|nada|rien|niente|nada|ничего́|لَا شَيْء
+17|alguien|quelqu'un|qualcuno|alguém|кто́-то|أَحَد
+17|todos|tous|tutti|todos|все|جَمِيع
+18|quizás|peut-être|forse|talvez|мо́жет быть|رُبَّمَا
+18|claro, por supuesto|bien sûr|certo|claro|коне́чно|طَبْعًا
+18|conmigo|avec moi|con me|comigo|со мной|مَعِي
+18|contigo|avec toi|con te|-|с тобо́й|مَعَكَ
+18|tampoco|non plus|neanche|também não|то́же не|-
+19|que (creo que…)|que|che|que|-|أَنَّ
+19|para (hacer algo)|-|-|-|что́бы|لِكَيْ
+19|a qué hora|à quelle heure|a che ora|a que horas|во ско́лько|-
+19|de dónde|d'où|di dove|de onde|отку́да|مِنْ أَيْنَ
+20|primero|d'abord|-|primeiro|снача́ла|أَوَّلًا
+20|luego|puis|poi|-|зате́м|ثُمَّ
+20|por fin|enfin|finalmente|finalmente|наконе́ц|أَخِيرًا
+20|aunque|même si|anche se|embora|хотя́|رَغْمَ أَنَّ
+20|sin embargo|pourtant|tuttavia|porém|одна́ко|-
+20|que, el que (relativo)|-|-|-|кото́рый|الَّذِي
