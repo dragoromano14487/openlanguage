@@ -49,24 +49,27 @@ class EntrySheet : BottomSheetDialogFragment() {
         b.translit.isVisible = b.translit.text.isNotBlank()
         b.meaning.text = e.spanish
 
-        val hasExample = !e.example.isNullOrBlank() || !e.exampleTranslit.isNullOrBlank()
-        b.exampleCard.isVisible = hasExample
-        b.example.text = e.example ?: e.exampleTranslit
+        b.exampleCard.isVisible = e.exampleShown != null
+        b.example.text = e.exampleShown
+        b.exampleListen.isVisible = e.example != null
+        b.exampleListen.setOnClickListener { e.example?.let { speak(it, lang) } }
         b.exampleSpanish.text = e.exampleSpanish
         b.exampleSpanish.isVisible = !e.exampleSpanish.isNullOrBlank()
 
         b.noteCard.isVisible = !e.note.isNullOrBlank()
         b.note.text = e.note
 
-        b.listen.setOnClickListener {
-            speaker?.speak(e.speakable, lang.ttsTag) { ok ->
-                if (!ok) context?.let { it.toast(it.getString(R.string.no_voice, lang.english)) }
-            }
-        }
+        b.listen.setOnClickListener { speak(e.speakable, lang) }
         b.copy.setOnClickListener {
             requireContext().copyToClipboard(listOf(e.word, e.spanish).joinToString(" — "))
         }
         b.english.setOnClickListener { translate(lang, e) }
+    }
+
+    private fun speak(text: String, lang: Lang) {
+        speaker?.speak(text, lang.ttsTag) { ok ->
+            if (!ok) context?.let { it.toast(it.getString(R.string.no_voice, lang.english)) }
+        }
     }
 
     private fun translate(lang: Lang, e: Entry) {

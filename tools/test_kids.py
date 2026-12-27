@@ -1,13 +1,24 @@
 #!/usr/bin/env python3
-"""Plays every lesson of the kids' game in every language, with right and wrong answers.
+"""Plays every lesson of the kids' game in every language, with right and wrong answers,
+and checks that build_voices.py records everything the game says.
 
 Needs: pip install playwright && playwright install chromium
 Run:   python3 tools/test_kids.py
 """
 import pathlib, sys
 from playwright.sync_api import sync_playwright
+from build_voices import texts
 
 PAGE = (pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/kids/index.html").as_uri()
+
+# Stands in for the Android app: keeps what the game asks it to say.
+NATIVE = """
+window.SAID = new Set();
+window.Native = {
+  load: () => localStorage.getItem('kami'), save: j => localStorage.setItem('kami', j),
+  say: t => { SAID.add(t); }, hasVoice: () => true, buzz: () => {}, openGrownups: () => {},
+};
+"""
 
 PLAYER = r"""
 ({lang, wrongEvery, voice}) => {
@@ -69,8 +80,10 @@ with sync_playwright() as p:
     b = p.chromium.launch()
     failed = False
     for lang in ("fr", "it", "pt", "ru", "ar"):
-        for wrong_every in (0, 4):
+        for wrong_every, app in ((0, False), (4, False), (3, True)):
             page = b.new_context(viewport={"width": 360, "height": 640}, reduced_motion="reduce").new_page()
+            if app:
+                page.add_init_script(NATIVE)
             errors = []
             page.on("pageerror", lambda e: errors.append(str(e)))
             page.goto(PAGE)
@@ -79,10 +92,14 @@ with sync_playwright() as p:
             page.click(f"[data-l={lang}]")
             r = page.evaluate(PLAYER, {"lang": lang, "wrongEvery": wrong_every, "voice": True})
             bad = r.pop("bad") + errors
-            print(lang, "with mistakes" if wrong_every else "all right", r)
+            print(lang, "in the app" if app else "with mistakes" if wrong_every else "all right", r)
             course = page.evaluate("l => { const L = COURSE.langs[l]; return L.w.length + L.f.length + L.s.length }", lang)
             if r["album"] < course:
                 bad.append(f"{lang}: only {r['album']} of {course} items reached the review")
+            if app:
+                said = set(page.evaluate("[...SAID]"))
+                bad += [f"{lang}: no recording for {t!r}" for t in sorted(said - set(texts(lang)))]
+                print("  ", len(said), "different texts heard")
             for x in bad[:15]:
                 print("   FAIL", x)
             failed |= bool(bad)

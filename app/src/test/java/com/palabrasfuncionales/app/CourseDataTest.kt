@@ -38,4 +38,11 @@ class CourseDataTest {
             assertTrue(code, pack.entries.none { it.spanish.isBlank() })
         }
     }
+
+    @Test
+    fun everyArabicExampleCanBeHeardAndRead() {
+        val pack = DictionaryRepository.parse("ar", File(assets, "dict/ar.json").readText())
+        assertTrue(pack.entries.count { it.example != null } > 150)
+        assertTrue(pack.entries.all { (it.example == null) == (it.exampleTranslit == null) })
+    }
 }
